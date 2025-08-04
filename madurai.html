@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Madurai - The Temple City</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Basic Resets & Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+       /* --- Hero Section - Welcome (now with White Background) --- */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    background-color:#fffff; /* Set background to White */
+    /* Removed background-image, background-repeat, background-position, background-size, background-attachment if they were here */
+}
+.hero-section h1 {
+    color:white; /* Set H1 font color to Maroon */
+    text-shadow: none; /* Remove text shadow if it was present for dark backgrounds */
+}
+
+.hero-section p {
+    color: #555; /* A darker grey for better readability on white, if you have a paragraph here */
+}
+
+/* Hide video and overlay if they were present */
+.video-background, .video-overlay {
+    display: none;
+}
+
+/* Also, ensure your general body text color is not overriding this */
+body {
+    /* ... other body styles ... */
+    color: #333; /* Keep general body text dark grey or whatever you prefer for other sections */
+    background-color:white; /* Or white, depending on your overall body background preference  #F8F8F8; */
+}        .container {
+            max-width: 1650px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: #800000; /* Maroon for headings */
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3.8em;
+            margin-top: 0;
+            animation: fadeInDown 1.5s ease-out;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+            color: white; /* H1 in hero section remains white for contrast */
+        }
+
+        h2 {
+            font-size: 2.8em;
+            border-bottom: 3px solid #ffc107; /* Amber accent under main headings */
+            padding-bottom: 15px;
+            display: inline-block;
+            margin-bottom: 40px;
+        }
+        h3 {
+            font-size: 1.6em;
+            margin-top: 0;
+            color: #800000; /* Gallery item headings changed to Maroon */
+            margin-bottom: 10px;
+            text-align: center; /* Ensure h3 also centers if it's not in gallery item */
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+            color: #555; /* Slightly lighter gray for paragraph text */
+        }
+
+        /* --- Navigation Bar --- */
+        .navbar {
+            background-color: #800000; /* Solid maroon for navbar */
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Stronger shadow */
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .navbar-brand {
+            color: white;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8em;
+            text-decoration: none;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 30px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 400;
+            font-size: 1.1em;
+            transition: color 0.3s ease, border-bottom 0.3s ease;
+            padding-bottom: 5px;
+            border-bottom: 2px solid transparent;
+        }
+
+        .nav-links a:hover {
+            color: #ffc107; 
+            border-bottom: 2px solid #ffc107;
+        }
+
+        .hero-section {
+    height: 100vh;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color: white;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    background-image:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.6)),url('https://pbs.twimg.com/media/FjyEXDzaAAAAzVy?format=jpg&name=4096x4096'); 
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}        .hero-content {
+            position: relative;
+            z-index: 1;
+            padding: 20px;
+            min-width: 1200px;
+        }
+
+        /* --- Main Content Area - NO fixed map background anymore --- */
+        .gallery-scroll-wrapper {
+    display: flex;
+    justify-content: center;
+     align-items:center;
+     text-align:center;
+    min-width: 50%;
+    overflow: hidden;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* Scrollable container */
+.gallery-scroll {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+    scroll-behavior: smooth;
+    max-width: 1200px; /* limits width and centers content */
+}
+
+/* Optional: Hide scrollbar in WebKit browsers */
+.gallery-scroll::-webkit-scrollbar {
+    display: none;
+}
+.gallery-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+
+.gallery-item {
+    flex: 0 0 auto; /* Prevent flex items from growing */
+    width: 50spx; /* Adjust box width */
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+    background-color: #fff;
+    transition: transform 0.3s;
+}
+
+.gallery-item img {
+    width: 50%;
+    height: 100px; /* Adjust height */
+    object-fit: cover;
+}
+
+.gallery-item-content {
+    padding: 10px;
+}
+
+.gallery-item h3 {
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+.gallery-item p {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* Optional hover effect */
+.gallery-item:hover {
+    transform: scale(1.05);
+}
+        /* Quotes Section */
+        .quotes-section {
+            background-color: #FFFFFF; /* Pure white background */
+            padding: 80px 0;
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+            z-index: 0;
+            border: 2px solid #800000; /* Maroon border */
+            border-radius: 10px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+        }
+
+        .quote-card {
+            background-color: #FDFDFD; /* Slightly off-white for quote cards */
+            padding: 30px;
+            margin: 20px auto;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+            max-width: 800px;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+            border-left: 6px solid #800000; /* Stronger maroon accent border */
+        }
+
+        .quote-card p {
+            font-style: italic;
+            font-size: 1.4em;
+            color: #6a0000; /* Darker maroon for quote text */
+            margin-bottom: 15px;
+        }
+
+        .quote-card span {
+            display: block;
+            font-weight: 500;
+            color: #800000; /* Maroon for quote author */
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+
+        .quote-card.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+      /* --- Gallery Scroll Container --- */
+.gallery-scroll {
+    display: flex;
+    align-items:center;
+    text-align:center;
+    min-width:1000px;
+    margin-left:500px;
+    overflow-x: auto;
+    gap: 20px;
+    scroll-behavior: smooth;
+    padding-bottom: 20px;
+     
+}
+
+/* Hide scrollbar in WebKit browsers */
+.gallery-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* --- Individual Gallery Card (Styled like district-card) --- */
+.gallery-item {
+    flex: 0 0 300px; /* Fixed width same as before */
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 0;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+/* Hover effect */
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 0; /* square image edges */
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform:scale(1.08);
+}
+
+.gallery-scroll-wrapper {
+    display:flex;
+    justify-content:center;
+    display:flex align-items:center 
+text-align:center /* Horizontally center the scroll container */
+    min-width:50%;
+margin-	right:500px;
+}
+
+.gallery-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    scroll-behavior: smooth;
+    padding: 20px 0;
+    max-width: 90vw; /* optional, to control width */
+}
+
+.gallery-scroll::-webkit-scrollbar {
+    display: none; /* Optional: hide scrollbar */
+}
+
+.gallery-item h3 {
+    font-size: 1.6em;
+    color: #800000;
+    margin: 0 0 10px;
+}
+
+.gallery-item p {
+    font-size: 1em;
+    color: #555;
+    line-height: 1.7;
+}
+
+        //* --- Nearby Tourist Places Section Styles (Light Background, Maroon & Black Text) --- */
+/* District Scroll Container */
+.district-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    scroll-behavior: smooth;
+    padding-bottom: 20px;
+}
+
+/* Individual District Card */
+.district-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    min-width: 300px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    flex-shrink: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.district-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Styling */
+.district-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Headings and Text */
+.district-card h3 {
+    color: #800000;
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+.district-card p {
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.nearby-list {
+    padding-left: 20px;
+    list-style-type: disc;
+    color: #555;
+}
+/* Horizontal scroll wrapper */
+#nearby .district-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+}
+
+/* Hide scrollbar in WebKit browsers (optional) */
+#nearby .district-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* Card styles */
+#nearby .district-card {
+    flex: 0 0 300px; /* Fixed width */
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+#nearby .district-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings and text colors */
+#nearby h3,
+#nearby h4 {
+    color: #800000;
+}
+
+#nearby p,
+#nearby li {
+    color: #333;
+}
+
+/* List styles */
+#nearby .nearby-list {
+    padding-left: 20px;
+    list-style-type: disc;
+}
+
+/* Paragraphs inside cards */
+#nearby p {
+    color: #333; /* Dark black for clear readability on white */
+    margin-bottom: 15px;
+}
+
+/* List text inside cards */
+#nearby li {
+    color: #333; /* Dark black for list items */
+}
+
+/* Optional: Style for the section heading */
+#nearby > .container > h2 {
+    color: #800000; /* Maroon heading for section title */
+}
+
+        #nearby .nearby-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        #nearby .nearby-list li {
+            margin-bottom: 8px;
+            font-size: 1.1em;
+            color: #F0F0F0; /* List items slightly off-white */
+        }
+
+        #nearby .nearby-list strong {
+            color: #ffc107; /* Highlight names in amber */
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: #6a0000; /* Darker maroon for footer */
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+            font-size: 1em;
+        }
+
+        footer p {
+            margin-bottom: 5px;
+        }
+
+        /* --- Back to Top Button --- */
+        #backToTopBtn {
+            display: none;
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 99;
+            border: none;
+            outline: none;
+            background-color: #ffc107;
+            color: white;
+            cursor: pointer;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 18px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        #backToTopBtn:hover {
+            background-color: #ffa000;
+            transform: translateY(-5px);
+        }
+
+        /* --- Lightbox for Image Viewer --- */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            padding-top: 50px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+
+        .lightbox-content {
+            margin: auto;
+            display: block;
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+            animation: zoomIn 0.3s ease-out;
+        }
+
+        .lightbox-caption {
+            margin: auto;
+            display: block;
+            width: 80%;
+            text-align: center;
+            color: #ccc;
+            padding: 10px 0;
+            height: 150px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .lightbox-close:hover,
+        .lightbox-close:focus {
+            color: #bbb;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes zoomIn {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .navbar .container {
+                flex-direction: column;
+            }
+            .nav-links {
+                margin-top: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .nav-links li {
+                margin: 0 15px 10px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.8em; }
+            h2 { font-size: 2.2em; }
+            .hero-section {
+                background-attachment: scroll;
+            }
+            .video-background {
+                display: none;
+            }
+            .quote-card p { font-size: 1.2em; }
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            .section-padding {
+                padding: 40px 15px;
+            }
+            .main-content-wrapper {
+                /* Removed background-attachment, background-size, background-position for mobile too */
+            }
+            #nearby h3 {
+                font-size: 1.8em;
+                text-align: center;
+            }
+            #nearby h4 {
+                font-size: 1.4em;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 2.2em; }
+            h2 { font-size: 1.8em; }
+            .container { padding: 15px; }
+            .navbar-brand { font-size: 1.5em; }
+            .nav-links a { font-size: 1em; }
+            .gallery-item img { height: 200px; }
+            .gallery-item-content { padding: 15px; }
+            #nearby .nearby-list li {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header id="home" class="hero-section">
+        <video autoplay muted loop playsinline class="video-background" id="background-video">
+            <source src="videos/madurai-hero-video.mp4" type="video/mp4">
+            <source src="videos/madurai-hero-video.webm" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+        <div class="hero-content">
+        </div>
+    </header>
+<section id="quotes" class="quotes-section">
+    <div class="container">
+        <h2>Madurai — Heritage // மதுரை — பாரம்பரியம்</h2>
+
+        <div class="quote-card">
+            <p>"Madurai is not just a city; it's a living, breathing testament to ancient Tamil culture and spiritual grandeur."</p>
+            <p>“மதுரை ஒரு நகரமல்ல; அது வாழும், சுவாசிக்கும் பழமையான தமிழ் பண்பாட்டின் மற்றும் ஆன்மீக மகத்துவத்தின் சாட்சி.”</p>
+            <span>- A devotee's experience / ஒரு பக்தரின் அனுபவம்</span>
+        </div>
+
+        <div class="quote-card">
+            <p>"The Meenakshi Temple stands as an architectural marvel, a beacon of devotion, and the very heart of Madurai."</p>
+            <p>“மீனாக்ஷி அம்மன் கோவில் ஒரு கட்டிடக் கலை அதிசயம், பக்தியின் ஒளிக்கோபுரம் மற்றும் மதுரையின் இதயம் ஆகும்.”</p>
+            <span>- Architectural historian / கட்டிட வரலாற்றாளர்</span>
+        </div>
+
+        <div class="quote-card">
+            <p>"In Madurai, every stone tells a story, every street echoes with hymns, and every meal is a feast for the soul."</p>
+            <p>“மதுரையில் ஒவ்வொரு கல்லும் ஒரு கதையைச் சொல்கிறது, ஒவ்வொரு தெருவும் பாடல்களுடன் ஒலிக்கிறது, மற்றும் ஒவ்வொரு உணவும் ஆன்மாவிற்கு ஒரு விருந்து ஆகும்.”</p>
+            <span>- A happy tourist / ஒரு மகிழ்ச்சியான சுற்றுலா பயணி</span>
+        </div>
+    </div>
+</section>
+
+
+    <main class="main-content-wrapper">
+        <section id="temples" class="section-padding">
+            <div class="container">
+                <h2>City of Heritage</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-src="images/meenakshi-amman-temple-large.jpg" data-caption="Meenakshi Amman Temple - A masterpiece of Dravidian architecture.">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd5GWM344dh2AmxtGoNh7kyEEV7XUZ9GdjIRjEpNxL2gJZbM34VtPSOTrk31C_k0rS-z4&usqp=CAU" alt="Meenakshi Amman Temple">
+                        <div class="gallery-item-content">
+                            <h3>Meenakshi Amman Temple</h3>
+                            <p>An architectural marvel known for its towering gopurams, vibrant sculptures, and sacred ponds. It's the spiritual heart of Madurai.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-src="images/koodal-azhagar-temple-large.jpg" data-caption="Koodal Azhagar Temple - A significant Vaishnavite shrine.">
+                        <img src="https://res.cloudinary.com/dyiffrkzh/image/upload/c_fill,f_auto,fl_progressive.strip_profile,g_center,h_400,q_auto,w_700/v1685122762/bbj/lcradms0wzqku5kpottk.jpg" alt="Koodal Azhagar Temple">
+                        <div class="gallery-item-content">
+                            <h3>Koodal Azhagar Temple</h3>
+                            <p>A significant Vaishnavite temple dedicated to Lord Vishnu, featuring intricate carvings and a unique structure.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-src="images/thirupparankundram-murugan-temple-large.jpg" data-caption="Thirupparankundram Murugan Temple - One of the Arupadaiveedu.">
+                        <img src="https://travelsetu.com/apps/uploads/new_destinations_photos/destination/2023/12/21/ef8b5ae13350024da27eeee95c013f77_1000x1000.jpg" alt="Thirupparankundram Murugan Temple">
+                        <div class="gallery-item-content">
+                            <h3>Thirupparankundram Murugan Temple</h3>
+                            <p>One of the six abodes of Lord Murugan, carved out of rock and steeped in mythological significance.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-src="images/alnagar-mosque-large.jpg" data-caption="Kazimar Big Mosque and Maqbara - A historic Islamic landmark.">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgzaA81iLficNZY9-FZ2_t0Ea4FP3GYvRhaQ&s" alt="Kazimar Big Mosque">
+                        <div class="gallery-item-content">
+                            <h3>Kazimar Big Mosque</h3>
+                            <p>One of the oldest and largest mosques in Madurai, reflecting the city's diverse religious heritage and history.</p>
+                        </div>
+                    </div>
+               <div class="gallery-item" data-src="images/koodal-azhagar-temple-large.jpg" data-caption="St. Mary's Cathedral A historic church in Madurai">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/ST.MARY%27S_CATHEDRAL_FRONT_VIEW.jpg/250px-ST.MARY%27S_CATHEDRAL_FRONT_VIEW.jpg" alt="St. Mary's Cathedral">
+                        <div class="gallery-item-content">
+                            <h3>St. Mary's Cathedral</h3>
+                            <p>A historic church in Madurai known for its Gothic architecture, serene atmosphere, and beautiful stained glass windows.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="places" class="section-padding">
+            <div class="container">
+                <h2>Madurai Highlights</h2>
+                <div class="gallery-grid">
+<div class="gallery-item" data-src="" data-caption="Keeladi - Archaeological excavations revealing ancient Tamil civilization.">
+    <img src="https://th-i.thgim.com/public/incoming/cyy0zw/article66945395.ece/alternates/FREE_1200/Keeladi_Museum__18.jpg" alt="Keeladi Excavation Site">
+    <div class="gallery-item-content">
+        <h3>Keeladi</h3>
+        <p>Keeladi is an archaeological site near Madurai, showcasing evidence of an advanced Tamil civilization dating back to the Sangam era.</p>
+    </div>
+</div>
+                    <div class="gallery-item" data-src="images/thirumalai-nayakkar-palace-large.jpg" data-caption="Thirumalai Nayakkar Palace - A stunning example of Indo-Saracenic architecture.">
+                        <img src="https://media.istockphoto.com/id/1250999290/photo/thirumalai-nayak-palace-in-madurai.jpg?s=612x612&w=0&k=20&c=osQY7J72-3SoHqRb7PbOMfuWJc9R3GTXznWr9oIOtHI=" alt="Thirumalai Nayakkar Palace">
+                        <div class="gallery-item-content">
+                            <h3>Thirumalai Nayakkar Palace</h3>
+                            <p>A magnificent 17th-century palace built by King Thirumalai Nayak, famous for its grand pillars and impressive architecture.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-src="images/gandhi-memorial-museum-large.jpg" data-caption="Gandhi Memorial Museum - A tribute to the Father of the Nation.">
+          <img src="https://www.transindiatravels.com/wp-content/uploads/gandhi-museum-1.jpg" alt="Gandhi Memorial Museum">
+          <div class="gallery-item-content">
+            <h3>Gandhi Memorial Museum</h3>
+            <p>Houses a poignant collection of Mahatma Gandhi's personal belongings and exhibits detailing India's freedom struggle.</p>
+          </div>
+        </div>                    <div class="gallery-item" data-src="images/vandiyur-mariamman-teppakulam-large.jpg" data-caption="Vandiyur Mariamman Teppakulam - Site of the annual Float Festival.">
+                        <img src="https://media.istockphoto.com/id/478012283/photo/vandiyur-mariamman-teppakulam.jpg?s=612x612&w=0&k=20&c=z5ucgQEY1gCtD9VCZXtdm1aXl6eyCLseMFG23VDOAbk=" alt="Vandiyur Mariamman Teppakulam">
+                        <div class="gallery-item-content">
+                            <h3>Vandiyur Mariamman Teppakulam</h3>
+                            <p>A large, historic temple tank with an island temple in the center, hosting the vibrant annual float festival.</p>
+                        </div>
+                    </div>
+                     <div class="gallery-item" data-src="" data-caption="Vaigai Dam - A scenic spot for recreation and photography.">
+                        <img src="https://www.shutterstock.com/image-photo/vaigai-dam-reservoir-which-built-260nw-2221262295.jpg" alt="Vaigai Dam">
+                        <div class="gallery-item-content">
+                            <h3>Vaigai Dam</h3>
+                            <p>Located near Andipatti, this scenic dam across the Vaigai River offers beautiful views and a pleasant environment, ideal for picnics.</p>
+                        </div>
+                    </div>
+<div class="gallery-item" data-src="" data-caption="Kalaignar Centenary Library is a modern library in Madurai with books, digital resources, and study spaces for learning.">
+     <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxyaNEAUon4Yv_abkWvUfMENmucK2LnKV7tlPiN0PpQtzmFOi3PuBnKVH0yiE8zSvUF4EInTKi_TEjCvYufmVejBwqLGPvRG-p7ZW0HymW9KcxemlC-mqY8iGKEb6HovTp9x6-QcOvW60uAxuxvkQDnGoRQutiTbZjphx9XqjNdYUi68zSbdr8S6NY71uj/s5870/KCL%201%20crop.jpg" alt="Vaigai Dam">
+                        <div class="gallery-item-content">
+                            <h3>Kalaignar Centenary Library</h3>
+                            <p>Located in Madurai, the Kalaignar Centenary Library is a modern public library with a vast collection of books, digital resources, and quiet reading spaces, making it a popular place for learning and research.</p>
+                        </div>
+                    </div>
+<div class="gallery-item" data-src="" data-caption="Aayiram Kaal Mandapam - The 'Hall of Thousand Pillars' in Meenakshi Temple.">
+    <img src="https://i.pinimg.com/736x/48/a0/5a/48a05ab774a6d3cfbad1678a106a9791.jpg" alt="Aayiram Kaal Mandapam">
+    <div class="gallery-item-content">
+        <h3>Aayiram Kaal Mandapam</h3>
+        <p>Located inside Meenakshi Amman Temple, this hall features 985 intricately carved pillars, a true marvel of Dravidian architecture.</p>
+    </div>
+</div>
+
+
+                </div>
+            </div>
+        </section>
+        <section id="food" class="section-padding">
+            <div class="container">
+                <h2>Delicious of Madurai</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-src="images/jigarthanda-large.jpg" data-caption="Jigarthanda - Madurai's famous 'Heart Cooler'.">
+                        <img src="https://www.jilljilljigarthanda.com/img/product/large/famous2.jpg" alt="Jigarthanda">
+                        <div class="gallery-item-content">
+                            <h3>Jigarthanda</h3>
+                            <p>A unique and refreshing cold beverage, a true Madurai specialty, perfect for cooling down on a hot day.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-src="images/madurai-parotta-salna-large.jpg" data-caption="Madurai Parotta with Salna - A culinary icon.">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpEmykZCC5_QjqMotHSpSsMPYl5WS66qpd_hd17TefmzuUsAKdNJwA9P9CdD4QZv36m8w&usqp=CAU" alt="Madurai Parotta with Salna">
+                        <div class="gallery-item-content">
+                            <h3>Madurai Parotta with Salna</h3>
+                            <p>The iconic flaky parotta, a staple street food, best enjoyed with the rich, flavorful Salna gravy.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-src="images/kari-dosai-large.jpg" data-caption="Kari Dosai - A rich layered dosa with minced meat.">
+    <img src="https://www.kannammacooks.com/wp-content/uploads/madurai-kari-dosai-recipe.jpg" alt="Kari Dosai">
+    <div class="gallery-item-content">
+        <h3>Kari Dosai</h3>
+        <p>A signature dish from Madurai featuring a thick dosa topped with spicy minced meat and egg, offering a unique fusion of flavors.</p>
+    </div>
+</div>
+                    <div class="gallery-item" data-src="images/vaala-elai-virundhu-large.jpg" data-caption="Vaala Elai Virundhu - A traditional South Indian feast served on a banana leaf.">
+    <img src="https://media.istockphoto.com/id/682477410/photo/banana-leaf-rice.jpg?s=612x612&w=0&k=20&c=Gygl85axt5B9ZSioULTNDcBNcHeDB5p1RzOr4zIT7O0=" alt="Vaala Elai Virundhu">
+    <div class="gallery-item-content">
+        <h3>Vaala Elai Virundhu</h3>
+        <p>Experience the authentic taste of Madurai with a traditional South Indian feast, served on a fresh banana leaf, a true culinary delight.</p>
+    </div>
+</div>     
+<div class="gallery-item" data-src="images/idly-large.jpg" data-caption="Idly - Soft and fluffy South Indian rice cakes.">
+    <img src="https://www.shutterstock.com/image-photo/many-idli-idly-popular-breakfast-260nw-2089853356.jpg" alt="Idly">
+    <div class="gallery-item-content">
+        <h3>Idly</h3>
+        <p>Soft, steamed rice cakes commonly served with chutney and sambar — a staple breakfast in Madurai and across South India.</p>
+    </div>
+</div>
+               
+</div>
+                </div>
+            </div>
+        </section>
+<section id="madurai-map" style="padding: 40px 0; background-color: #f9f9f9;">
+  <div class="container" style="text-align: center;">
+    <h2 style="color: #800000; margin-bottom: 20px;">Madurai Tourist Map</h2>
+    <p style="margin-bottom: 20px;">Explore the location of Madurai and plan your journey with ease.</p>
+
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3947.809573148493!2d78.11413887490725!3d9.919504174142368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c58465d0fd15%3A0x7015911d9a70f46c!2sMadurai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1720074600000!5m2!1sen!2sin" 
+      width="100%" 
+      height="450" 
+      style="border:0; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+        
+<div class="absolute inset-0" style="background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png'); background-position: center; background-size: cover;"></div>
+
+    <section id="nearby">
+    <div class="container">
+        <h2>Nearby Tourist Places</h2>
+        <p style="text-align: center; margin-bottom: 30px;">
+            Beyond Madurai, explore the rich cultural and natural beauty of its neighboring districts.<br>
+                      *Click on Place name to get Map*
+        </p>
+
+        <!-- Horizontal Scroll Container -->
+        <div class="district-scroll">
+            <div class="district-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCXe1L0lVseNDPYaOChdWqCqgTjySxdj_8Cw&s" alt="Dindigul Image">
+                <h3>Dindigul</h3>
+                 <ul class="nearby-list">
+                     <li><strong><a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Kodaikanal/" target="_blank" style="color: #800000; text-decoration: none;">Kodaikanal</a></strong></li>
+                     <li><strong><a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Palani+Murugan+Temple/" target="_blank" style="color: #800000; text-decoration: none;">Palani Murugan Temple</a></strong></li>               
+               </div>
+            <div class="district-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOea7erZESez9bOyHoYUpLt67ps2H3MMlyKg&s" alt="Theni Image">
+                <h3>Theni</h3>
+                <ul class="nearby-list">
+                    <li><strong><a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Thekkady/" target="_blank" style="color: #800000; text-decoration: none;">Thekkady</a></strong></li>
+                    <li><strong><a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Meghamalai+Wildlife+Sanctuary/" target="_blank" style="color: #800000; text-decoration: none;">
+                Meghamalai Wildlife Sanctuary</a></strong></li>
+                    <li><strong> <a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Vaigai+Dam/" target="_blank" style="color: #800000; text-decoration: none;">Vaigai Dam</a></strong></li>
+                    <li><strong><a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Suruli+Falls/" target="_blank" style="color: #800000; text-decoration: none;">Suruli Falls</a></strong></li>
+                </ul>
+
+            </div>
+<div class="district-card">
+                <img src="https://www.shutterstock.com/image-vector/ramanathapuram-district-tamilnadu-english-tamil-260nw-2354765267.jpg" alt="Virudhunagar Image">
+                <h3>Ramanadhapuram</h3>
+                <ul class="nearby-list">
+                    <li><strong><a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Abdul+Kalam+Memorial+House/" target="_blank" style="color: #800000; text-decoration: none;">Abdul Kalam Memorial House</a></strong></li>
+<li><strong><a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Ramanathaswamy+Temple,+Rameswaram" target="_blank" style="color: #800000; text-decoration: none;">Ramanathaswamy Temple, Rameswaram</a></strong></li>
+
+    </ul>
+            </div>
+            <div class="district-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3EZ5UWbpdYhnprBVJ1-2u2MNZGkTXyBaqpA&s" alt="Virudhunagar Image">
+                <h3>Virudhunagar</h3>
+                <ul class="nearby-list">
+                    <li><strong><a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Srivilliputhur+Andal+Temple/" target="_blank" style="color: #800000; text-decoration: none;">Srivilliputhur Andal Temple</a></strong></li>
+                    <li><strong><a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Sathuragiri+Hills/" target="_blank" style="color: #800000; text-decoration: none;">Sathuragiri Hills(Sundara Mahalingam Temple)</a></strong></li>
+                </ul>
+            </div>
+
+            <div class="district-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy75YovuSkgoCbCgKU1mfT-R8kQ-9rOvSUIA&s" alt="Sivaganga Image">
+                <h3>Sivaganga</h3>
+                <ul class="nearby-list">
+<li><strong><a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Aayiram+Jannal+Veedu,+Karaikudi" target="_blank" style="color: #800000; text-decoration: none;">Aayiram Jannal Veedu</a></strong></li>
+                    <li><strong><a href="https://www.google.com/maps/dir/Thiagarajar+College+of+Engineering,+Madurai/Pillayarpatti+Vinayagar+Temple/" target="_blank" style="color: #800000; text-decoration: none;">Pillayarpatti Vinayagar Temple</a></strong></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+        </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Madurai Tourism. All rights reserved.</p>
+            <p>Experience the soul of Tamil Nadu.</p>
+        </div>
+    </footer>
+
+    <button onclick="topFunction()" id="backToTopBtn" title="Go to top">&#9650;</button>
+
+    <div id="myLightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="img01">
+        <div id="caption" class="lightbox-caption"></div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- Scroll-triggered Animations for Sections and Gallery Items ---
+            const animateOnScroll = (entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target); // Stop observing once animated
+                    }
+                });
+            };
+
+            const observerOptions = {
+                root: null, // viewport
+                rootMargin: '0px',
+                threshold: 0.1 // Trigger when 10% of the element is visible
+            };
+
+            const observer = new IntersectionObserver(animateOnScroll, observerOptions);
+
+            // Observe all sections, gallery items, and quote cards
+            document.querySelectorAll('.section-padding, .gallery-item, .quote-card, #nearby').forEach(el => {
+                observer.observe(el);
+            });
+
+            // --- Back to Top Button Logic ---
+            const backToTopBtn = document.getElementById("backToTopBtn");
+
+            // Show/hide the button based on scroll position
+            window.onscroll = function() {
+                if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                    backToTopBtn.style.display = "block";
+                } else {
+                    backToTopBtn.style.display = "none";
+                }
+            };
+
+            // Scroll to the top when button is clicked
+            window.topFunction = function() {
+                document.body.scrollTop = 0; // For Safari
+                document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
+            };
+
+            // --- Lightbox Functionality ---
+            const lightbox = document.getElementById('myLightbox');
+            const lightboxImg = document.getElementById('img01');
+            const lightboxCaption = document.getElementById('caption');
+            const closeBtn = document.querySelector('.lightbox-close');
+
+            document.querySelectorAll('.gallery-item img').forEach(img => {
+                img.addEventListener('click', function() {
+                    const parentItem = this.closest('.gallery-item');
+                    lightbox.style.display = 'block';
+                    lightboxImg.src = parentItem.getAttribute('data-src');
+                    lightboxCaption.innerHTML = parentItem.getAttribute('data-caption');
+                });
+            });
+
+            closeBtn.addEventListener('click', () => {
+                lightbox.style.display = 'none';
+            });
+
+            // Close lightbox if clicked outside the image
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) {
+                    lightbox.style.display = 'none';
+                }
+            });
+
+                   });
+    </script>
+</body>
+</html>

@@ -1,0 +1,3981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+	
+    <title>TCE Conference | Official Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Lora:wght@400;700&display=swap" rel="stylesheet"/>
+    <script src="https://kit.fontawesome.com/20c5629a29.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/20c5629a29.js" crossorigin="anonymous"></script>
+	    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <style>
+        /* --- Global CSS Variables --- */
+        :root {
+            --primary-maroon: #800000;
+            --accent-gold: #d4af37;
+            --light-bg: #fdfcf9; /* A very subtle off-white for main background */
+            --dark-text: #000000;
+            --light-text: #666;
+            --card-bg: #ffffff; /* Pure white for clean cards */
+            --footer-dark: #3b506b; /* Original footer color */
+            --header-height: 90px; /* Adjusted header height */
+
+            /* Call for Papers Specific Colors - Adapted to Maroon/Gold theme */
+            --cfp-bg-section: #FDFCF9; /* Using light-bg for seamless integration */
+            --cfp-text-dark: var(--dark-text); /* Main text color */
+            --cfp-text-medium: var(--light-text); /* Secondary text color */
+            --cfp-card-background: var(--primary-maroon); /* Maroon for the person cards */
+            --cfp-line-color: var(--accent-gold); /* Gold for the lines */
+            --cfp-shadow-light: rgba(0, 0, 0, 0.08); /* Subtle shadow */
+            --cfp-shadow-medium: rgba(0, 0, 0, 0.15); /* Deeper shadow */
+
+            /* Important Dates Section Specific Colors - Adapted to existing palette */
+            --important-dates-bg-dark: var(--primary-maroon); /* Dark background for events section */
+            --important-dates-accent-light: var(--accent-gold); /* Gold for accents */
+            --important-dates-date-bubble-bg: var(--card-bg); /* White for date bubble */
+            --important-dates-date-text: var(--dark-text); /* Dark text for date bubble */
+            --important-dates-date-day-color: var(--primary-maroon); /* Maroon for day number */
+            --important-dates-date-month-color: var(--light-text);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+      html {
+	  
+	        scroll-padding-top: 84px; 
+            scroll-behavior: auto !important;
+        }
+		html, body {
+       margin: 0;
+  padding: 0;
+}
+
+        
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--light-bg);
+            color: #000000;
+      
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased; /* Better font rendering */
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Lora', serif;
+            margin-top: 0;
+            margin-bottom: 0.5em;
+            color: var(--dark-text);
+        }
+
+        p {
+            margin-bottom:0.5em;
+        }
+
+        /* --- Header --- */
+                /* --- Header --- */
+/* --- Header --- */
+/* Top header with 3 image logos */
+/* --- Fixed Header Wrapper --- */
+    .header-wrapper {
+      position: fixed;
+      top: 0;
+	  
+      left: 0;
+      width: 100%;
+      z-index: 999;
+      background-color: white;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+  .topheader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 10px 20px;
+    position: relative;
+    flex-wrap: wrap;
+	height: 110px;
+	margin-top:10px;
+  }
+
+  .topheader img {
+    height: 100px;
+  }
+
+  .left-logo,
+  .right-logo {
+    flex: 1;
+  }
+
+  .left-logo {
+    text-align: left;
+  }
+
+  .left-logo img {
+    width: 350px;
+    height: auto;
+  }
+
+.center-logo img {
+    width: 380px;
+    height: auto;
+  }
+
+  .center-logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .right-logo {
+    text-align: right;
+  }
+
+  .navbar {
+    background-color: #800000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    flex-wrap: wrap;
+    position: relative;
+	
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+
+  .nav-links a:hover {
+    color: #ffcc00;
+  }
+
+  .register-btn {
+    background-color: yellow;
+    border-radius: 25px;
+    padding: 10px 20px;
+    color: black;
+    font-weight: bold;
+    white-space: nowrap;
+	margin-left:50px;
+  }
+
+  .register-btn:hover {
+    background-color: #800000;
+    color: white;
+  }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+  }
+
+  .hamburger div {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 4px 0;
+  }
+
+  .navbar-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+
+  /* Responsive Styles */
+
+  @media (max-width: 1200px) {
+    .hamburger {
+      display: flex;
+    }
+
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      width: 100%;
+      background-color: #800000;
+      margin-top: 10px;
+    }
+
+    .nav-links.active {
+      display: flex;
+    }
+
+    .navbar {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .register-btn {
+      align-self: flex-end;
+      margin-top: 10px;
+    }
+
+    .topheader {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .center-logo {
+      position: static;
+      transform: none;
+      margin: 10px 0;
+    }
+
+    .topheader img {
+      height: 60px;
+      width: auto;
+    }
+
+    .left-logo img,
+    .right-logo img,
+    .center-logo img {
+      width: 150px;
+      height: auto;
+    }
+  }
+/* ========================================================== */
+/* --- Hero Section (Banner) & Carousel Styling --- */
+/* ========================================================== */
+.hero-section {
+      position: relative;
+      height: 100vh;
+      overflow: hidden;
+      color: white;
+	  margin-top:100px;
+    }
+
+    .slide {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+
+    .slide.active {
+      opacity: 1;
+      z-index: 1;
+    }
+
+    .slide img {
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      filter: brightness(0.8);
+    }
+
+    .slide::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .overlay-year {
+      position: absolute;
+      top: 50px;
+      right: 20px;
+      background-color: rgba(0,0,0,0.6);
+      padding: 8px 15px;
+      border-radius: 5px;
+      font-size: 1rem;
+      z-index: 2;
+    }
+
+    .hero-content {
+      position: absolute;
+      top:40%;
+      left: 50%;
+      transform: translate(-50%, -40%);
+      text-align: center;
+      z-index: 3;
+      padding: 0 150px;
+    }
+
+    .hero-content h1 {
+      font-size: 5.5rem;
+	  margin-top:9px;
+      margin-bottom: 25px;
+      font-weight: 370;
+      text-shadow: 4px 4px 10px rgba(0,0,0,0.9);
+      letter-spacing: 1px;
+      line-height: 1.1;
+      color: white;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+	  font-family:Algerian;
+    }
+
+    .hero-content h2 {
+      font-size: 3rem;
+      margin-bottom: 35px;
+      font-weight: 300;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+      letter-spacing: 1.5px;
+      color: rgba(255, 255, 255, 0.9);
+	  font-family:Algerian ;
+    }
+
+    .date {
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: white;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+      margin-top: -15px;
+      margin-bottom: 40px;
+      letter-spacing: 1.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+	  font-family:Algerian ;
+    }
+
+    .controls {
+      position: absolute;
+      top: 50%;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      z-index: 4;
+      transform: translateY(-50%);
+    }
+
+    .controls button {
+      background-color: rgba(0,0,0,0.5);
+      border: none;
+      color: white;
+      padding: 10px;
+      font-size: 1.5rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .controls button:hover {
+      background-color: rgba(0,0,0,0.8);
+    }
+
+    /* Medium screens */
+    @media (max-width: 768px) {
+      .hero-content h1 {
+        font-size: 4rem;
+        white-space: normal;
+      }
+
+      .hero-content h2 {
+        font-size: 2.5rem;
+      }
+
+      .date {
+        font-size: 1.8rem;
+      }
+    }
+
+    /* Small screens (phones) */
+    @media (max-width: 768px) {
+      .hero-content h1 {
+        font-size: 2.8rem;
+        white-space: normal;
+      }
+
+      .hero-content h2 {
+        font-size: 1.8rem;
+      }
+
+      .date {
+        font-size: 1.4rem;
+        flex-direction: column;
+        text-align: center;
+      }
+	  
+
+      .controls button {
+        font-size: 1.2rem;
+        padding: 8px;
+      }
+    }
+	@media (min-width: 481px) and (max-width:1000px) {
+    .hero-content h1 {
+        font-size: 4rem; /* Larger for medium screens */
+    }
+    .hero-content h2 {
+        font-size: 2.5rem; /* Larger for medium screens */
+    }
+    .date {
+        font-size: 1.8rem; /* Larger for medium screens */
+        flex-direction: row; /* Maybe switch back to row for medium? */
+    }
+}
+
+/* Large screens: Apply even larger font sizes for screens 769px and up */
+@media (min-width: 769px)and (max-width: 1200px) {
+    .hero-content h1 {
+        font-size: 5.5rem;
+    }
+    .hero-content h2 {
+        font-size: 3rem;
+    }
+    .date {
+        font-size: 2.2rem;
+        flex-direction: row; /* Default for large screens */
+    }
+    .hero-content h1 {
+        white-space: nowrap; /* Back to nowrap for large screens */
+    }
+    .controls button {
+        font-size: 1.5rem;
+    }
+}
+	
+        /* --- Global CSS Variables (copied from your main code for consistency) --- */
+        :root {
+            --primary-maroon: #800000;    /* Dark Maroon */
+            --accent-gold: #D4AF37;       /* Classic Gold */
+            --light-bg: #fdfcf9;          /* A very subtle off-white for main background */
+            --dark-text: #000000;         /* Pure Black for primary text */
+            --light-text: #666666;        /* Medium Grey for secondary text/subtitles */
+            --card-bg: #ffffff;          /* Pure white for clean cards */
+            --card-shadow-base: rgba(0, 0, 0, 0.1);
+            --card-shadow-hover: rgba(0, 0, 0, 0.2);
+
+            /* Optional subtle background gradient (if used on body) */
+            --body-gradient: linear-gradient(135deg, #fdfcf9 0%, #f7f3ed 100%); /* Adjusted for lighter theme */
+        }
+
+        /* Basic Resets (from your main code) */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        guest{
+            font-family: 'Montserrat', sans-serif;
+            background: var(--light-bg); /* Use light-bg for simpler standalone view */
+            color: var(--dark-text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            padding: 30px 30px; /* Padding for standalone view */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 10vh;
+            min-width:1200px; /* This ensures enough space for centering the overall section */
+        }
+
+        /* --- General Section Styling (from your main code, for the H2 and intro text) --- */
+        /* Note: This is applied to the H2 and intro-text within .chief-guest-section */
+        .chief-guest-section .section-title { /* New class for the main H2 */
+            font-family: 'Lora', serif;
+            color: var(--primary-maroon);
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 25px; /* Space below the main title */
+            position: relative;
+            padding-bottom: 15px;
+            letter-spacing: 1px;
+            display: inline-block; /* Allows underline to fit content */
+        }
+
+        .chief-guest-section .section-title::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 6px;
+            background-color: var(--accent-gold);
+            border-radius: 4px;
+        }
+
+        .chief-guest-section .intro-text {
+            text-align: center;
+            margin: 0 auto 60px auto; /* Centered, more space below */
+            font-size: 1.25rem;
+            color: var(--dark-text);
+            max-width: 900px;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+/* --- Chief Guest Section Specific Styling (Revised) --- */
+.chief-guest-section {
+    padding: 80px 20px;
+    
+    /* Remove or increase max-width to allow the section to grow */
+    /* max-width: 1100px; */ 
+    
+    /* If you want it to always fill the screen width: */
+    width: 100%; 
+
+    margin: 50px auto; 
+    text-align: center;
+    background-color: var(--card-bg);
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+        .chief-guest-section:hover {
+            transform: translateY(-10px); /* Lift on hover */
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25); /* Deeper shadow on hover */
+        }
+
+        .chief-guest-profile-content { /* New wrapper for the profile details */
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Centers items horizontally within this flex container */
+        }
+
+        .chief-guest-img {
+            max-width: 100%; /* Ensure image is responsive and doesn't overflow its container */
+            height: auto; /* Maintain aspect ratio */
+            width: 500px; /* Will scale down due to max-width */
+            height: 300px; /* Will scale down due to max-width */
+            object-fit: contain; /* Ensures the entire image is visible within its bounds */
+            border: 2px solid var(--accent-gold); /* Thicker gold border */
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); /* Subtle shadow for image */
+            margin-bottom: 25px; /* Space below image */
+			
+			
+        }
+		 .honour-guest-img {
+            max-width: 100%; /* Ensure image is responsive and doesn't overflow its container */
+            height: auto; /* Maintain aspect ratio */
+            width:300px; /* Will scale down due to max-width */
+            height: 300px; /* Will scale down due to max-width */
+            object-fit: contain; /* Ensures the entire image is visible within its bounds */
+            border: 1px solid var(--accent-gold); /* Thicker gold border */
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); /* Subtle shadow for image */
+            margin-bottom: 25px; /* Space below image */
+			
+			
+        }
+		
+
+        .chief-guest-name {
+            font-family: 'Lora', serif;
+            color: var(--primary-maroon);
+            font-size: 2rem;
+            font-weight: 500;
+            margin-bottom: 10px;
+            line-height: 1.1;
+        }
+
+        .chief-guest-designation {
+            font-size: 1.4rem;
+            color: var(--light-text);
+            margin-bottom: 30px;
+            font-weight: 500;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .chief-guest-designation::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent-gold);
+            border-radius: 2px;
+        }
+
+        .chief-guest-bio {
+            font-size: 1.1rem;
+            color: var(--dark-text);
+            line-height: 1.7;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .chief-guest-btn {
+            background-color: var(--primary-maroon);
+            border-color: var(--primary-maroon);
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-weight: 600;
+            color: white;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+            font-size: 1rem;
+        }
+
+        .chief-guest-btn:hover {
+            background-color: #6a0000;
+            border-color: #6a0000;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 992px) {
+            .chief-guest-section {
+                padding: 60px 20px;
+                max-width: 500%; /* Adjust for smaller screens too if needed */
+            }
+            .chief-guest-section .section-title {
+                font-size: 3rem;
+            }
+            .chief-guest-section .intro-text {
+                font-size: 1.15rem;
+                margin-bottom: 40px;
+            }
+            .chief-guest-img {
+                width: 180px;
+                height: 180px;
+                border-width: 6px;
+                margin-bottom: 20px;
+            }
+            .chief-guest-name {
+                font-size: 3rem;
+            }
+            .chief-guest-designation {
+                font-size: 1.2rem;
+                margin-bottom: 25px;
+            }
+            .chief-guest-bio {
+                font-size: 1rem;
+                margin-bottom: 25px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .chief-guest-section {
+                padding: 40px 15px;
+                max-width: 900px; /* Adjust for smaller screens */
+            }
+            .chief-guest-section .section-title {
+                font-size: 2.5rem;
+                margin-bottom: 20px;
+            }
+            .chief-guest-section .section-title::after {
+                width: 100px;
+                height: 4px;
+            }
+            .chief-guest-section .intro-text {
+                font-size: 1rem;
+                margin-bottom: 30px;
+            }
+            .chief-guest-img {
+                width: 160px;
+                height: 160px;
+                border-width: 5px;
+                margin-bottom: 20px;
+            }
+            .chief-guest-name {
+                font-size: 2.5rem;
+            }
+            .chief-guest-designation {
+                font-size: 1.1rem;
+                margin-bottom: 20px;
+            }
+            .chief-guest-designation::after {
+                width: 60px;
+                height: 3px;
+            }
+            .chief-guest-bio {
+                font-size: 0.95rem;
+                margin-bottom: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .chief-guest-section {
+                padding: 30px 30px;
+                max-width: 800%; /* Adjust for smallest screens */
+            }
+            .chief-guest-section .section-title {
+                font-size: 2rem;
+                margin-bottom: 15px;
+            }
+            .chief-guest-section .intro-text {
+                font-size: 0.95rem;
+                margin-bottom: 20px;
+            }
+            .chief-guest-img {
+                width: 80px;
+                height: 120px;
+                border-width: 4px;
+                margin-bottom: 15px;
+            }
+            .chief-guest-name {
+                font-size: 2rem;
+            }
+            .chief-guest-designation {
+                font-size: 1rem;
+                margin-bottom: 15px;
+            }
+            .chief-guest-bio {
+                font-size: 0.9rem;
+                margin-bottom: 15px;
+            }
+            .chief-guest-btn {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+        }
+
+	
+/* Container for the "About the insititute" section */
+/* Container for the "About the Institute" section */
+.about-insititute-section {
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    width: 1200px;
+    box-shadow: 0 8px 30px var(--cfp-shadow-medium);
+    padding: 20px;
+    text-align: justify;
+    margin: 20px auto 0 auto;
+    max-width: 1200px;
+    scroll-margin-top: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    border-top: 4px solid var(--accent-gold);
+    margin-bottom: 0!important;; /* Reduced bottom gap */
+}
+
+/* Main heading */
+.about-insititute-section h2 {
+    font-family: 'Georgia', serif;
+    font-size: 3em;
+    color: #8B0000;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 30px;
+    padding-bottom: 3px;
+    position: relative;
+}
+
+.about-insititute-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: #DAA520;
+    border-radius: 2px;
+}
+
+/* Stack image and text vertically */
+.about-content-columns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.insititute-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.insititute-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.insititute-details {
+    width: 100%;
+    line-height: 1.6;
+    color: #000000;
+    padding: 20px;
+    margin-bottom: 0 !important;
+}
+
+.insititute-details p {
+    margin-bottom: 0 !important; /* Ensure no extra space */
+}
+
+/* --- About Department Section --- */
+.about-dept-section {
+    padding-top: 0px; /* Adjusted gap between sections */
+    margin-top: 0 !important;;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0px;
+    height:460px;
+    text-align: justify;
+    width: 100%;
+    max-width: 100%;
+}
+
+.about-dept-section h2 {
+    font-family: 'Georgia', serif;
+    font-size: 2.5em;
+    color: #8B0000;
+    text-align: center;
+    width: 100%;
+    margin-top:0 !important; /* Tight margin */
+    padding-bottom: 3px;
+    padding-top: 0 !important;
+    position: relative;
+}
+
+.about-dept-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: #DAA520;
+    border-radius: 2px;
+	margin-bottom:0.1px;
+}
+
+.dept-details {
+    flex: 1.1; /* Slightly reduced */
+    min-width: 300px;
+    line-height: 1.8;
+    color: #000000;
+    margin: 0 !important;
+}
+
+
+.dept-details p {
+    margin-bottom: 0.5em;
+	margin-top:5px;
+}
+
+.dept-image {
+    flex: 1;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+    margin-right: 0px; /* Reduced space */
+    margin-top: 5px;
+	
+}
+
+
+.dept-image img {
+    width:100%;
+    height: 300px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	margin-top:0.5px;
+	margin-bottom:50px;
+	margin-right:20px;
+	
+}
+
+/* --- Original .about-conference-section (kept for completeness) --- */
+/* Container for the "About the Conference" section */
+.about-conference-section {
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    width: 1200px;
+    box-shadow: 0 8px 30px var(--cfp-shadow-medium);
+    padding: 20px;
+    margin: 20px auto; /* This controls space above/below this box */
+    max-width: 4000px; /* Consider reducing this max-width for a more constrained layout */
+    display: block;
+    height: auto;
+    border-top: 4px solid var(--accent-gold);
+	text-align: justify; 
+}
+
+.about-conference-section-dept {
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 10px 40px var(--cfp-shadow-medium);
+    padding: 20px;
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    height: 60px;
+    font-size: 1em;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-conference-section-dept h5 {
+    text-align: center;
+    width: 100%;
+    margin: 0;
+    Color: #800000;
+}
+
+.about-conference-section h2 {
+    font-family: 'Georgia', serif;
+    font-size: 3em;
+    color: #8B0000;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 30px;
+    padding-bottom: 3px;
+    position: relative;
+}
+
+.about-conference-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: #DAA520;
+    border-radius: 2px;
+}
+
+.conference-details {
+    line-height: 1.6;
+    color: #000000;
+}
+
+.conference-details p {
+    margin-bottom: 0.5em;
+}
+
+.conference-image {
+    display: none;
+}
+
+/* --- Responsive adjustments for ALL sections --- */
+@media (max-width: 768px) {
+    .about-insititute-section,
+    .about-dept-section,
+    .about-conference-section { /* Apply common responsive adjustments */
+        padding: 15px;
+        margin: 10px auto; /* Reduced margin for all sections on mobile */
+        width: 95%; /* Make them almost full width */
+        max-width: 95%; /* Ensure max-width is also responsive */
+        height: auto; /* Ensure height is auto on mobile */
+    }
+
+    .about-insititute-section h2,
+    .about-dept-section h2,
+    .about-conference-section h2 {
+        font-size: 2em;
+        margin-bottom: 15px;
+    }
+
+    .about-content-columns {
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .insititute-image,
+    .dept-image {
+        padding: 5px;
+        height: auto; /* Ensure image container height is auto */
+    }
+
+    .insititute-details,
+    .dept-details,
+    .conference-details {
+        font-size: 0.9em;
+        padding: 5px;
+    }
+
+    .about-dept-section {
+        flex-direction: column; /* Stack columns vertically on smaller screens */
+    }
+    .dept-details, .dept-image {
+        flex: none;
+        width: 100%;
+    }
+    .about-dept-section-dept {
+        max-width: 100%;
+    }
+}   
+	
+ /* --- General Section Styling --- */
+        .section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: auto;
+            color:#000000;
+
+        }
+
+        .section h2 {
+            font-family: Algerian;
+            color: var(--primary-maroon);
+            font-size: 4rem;
+            font-weight: 550;
+            margin-bottom: 45px;
+			 margin-top: 45px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section h2::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 6px;
+            background-color: var(--accent-gold);
+            border-radius: 4px;
+        }
+
+        .section .intro-text {
+            text-align: center;
+            margin-bottom: 60px;
+            font-size: 1.25rem;
+            color:#000000;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+	
+
+/* --- Speakers Section --- */
+#speakers {
+    background-color: var(--light-bg); /* Ensuring consistency */
+    /* Add padding if you want space around the speakers container */
+    padding: 50px 0; /* Example padding for the section */
+}
+
+.speakers-container {
+    display: flex;
+    flex-wrap: wrap; /* Keep wrap in case screen size is too small */
+    justify-content: center; /* Centers the row of cards */
+    gap: 20px; /* Adjusted space between cards, smaller to fit 4 */
+    margin-top: 50px;
+    max-width: 1200px; /* Example: Give it enough max-width */
+    margin-left: auto; /* Center the container itself */
+    margin-right: auto; /* Center the container itself */
+}
+
+.club-card {
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 280px; /* Fixed width for cards - keep this as it is */
+    height: 400px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers children horizontally */
+    justify-content: space-between;
+    /* border-top removed as per previous step, if it's meant under image */
+    flex-shrink: 0; /* Prevents cards from shrinking when space is tight */
+}
+
+/* ... rest of your CSS for .club-card:hover, .card-img-top, .card-body, etc. remains the same ... */
+
+.club-card .card-img-top {
+    width: 190px;
+    height: 270px; /* Fixed height for consistent image size */
+    border-radius: 50% / 50%; /* This will create a vertical oval */
+    border-bottom: 4px solid var(--accent-gold); /* Gold line below the oval image */
+    display: flex;
+    justify-content: center; /* Centers horizontally within the oval */
+    align-items: center;    /* Centers vertically within the oval */
+    object-fit: cover; /* Ensures the image covers the oval area without distortion */
+    overflow: hidden; /* Hides any parts of the image that extend beyond the oval border-radius */
+    margin-top: 20px; /* Adjust as needed for spacing from the top of the card */
+    margin-bottom: 10px; /* Adjust as needed for spacing from the card-body */
+}
+
+.club-card .card-title a {
+    color: var(--primary-maroon); /* Apply maroon color */
+    text-decoration: none; /* Remove underline */
+    transition: color 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.club-card .card-title a:hover {
+    color: #6a0000; /* Slightly darker maroon on hover for visual feedback */
+    text-decoration: underline; /* Add underline on hover if desired */
+}
+
+
+.speaker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px;
+  margin-top: 50px;
+  
+}
+
+
+.speaker-card {
+  background-color: #800000;
+  border-radius: 12px;
+  overflow: hidden;
+  color: #fff;
+  width: 280px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s ease;
+  margin: 0 auto; /* Center the card itself */
+  height:450px;
+  padding-top: 10px;
+  height:380px;
+}
+
+.speaker-card:hover {
+  transform: translateY(-5px);
+}
+
+.speaker-img {
+  height: 270px;
+  width: 80%;
+  margin: 0 auto; /* ✅ Center the div horizontally */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 90% / 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.speaker-info {
+  padding: 10px;
+  text-align: center;
+}
+
+.speaker-name {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 6px 0;
+  color: white;
+}
+
+.speaker-desc {
+  color: #d0d0d0;
+  font-weight: 500;
+  font-size: 14px;
+  margin: 4px 0;
+}
+    
+		/* --- Important Dates Section --- */
+        /* Variables for easy color adjustments if needed */
+        :root {
+            --primary-red: #8B0000; /* Darker red from the image */
+            --light-bg: #FCFCFC; /* Very light background */
+            --card-bg: #FFFFFF;
+            --text-dark: #333333;
+            --text-medium: #666666;
+            --shadow-color: rgba(0, 0, 0, 0.5);
+            --shadow-hover-color: rgba(0, 0, 0, 0.1);
+        }
+
+        /* General Body/Section Styling */
+        date-section {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            box-sizing: border-box;
+            overflow-x: auto; /* Allows horizontal scrolling if cards overflow */
+        }
+
+        .important-dates-section {
+            width: 100%;
+            max-width: 1200px;
+            padding: 60px 20px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        /* Section Header */
+        .section-header {
+            /* INCREASED GAP HERE */
+            margin-bottom: 80px; /* Increased space below the header */
+        }
+
+        .section-header h1 {
+            color: var(--primary-red);
+            font-size: 2.8em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h1::after {
+            content: '';
+            display: block;
+            width: 70%;
+            height: 3px;
+            background-color: var(--primary-red);
+            margin: 8px auto 0;
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            color: var(--text-medium);
+            font-size: 1.15em;
+            margin-top: 20px;
+        }
+
+        /* Cards Container */
+        .cards-container {
+            display: flex;
+            justify-content: center;
+			text-align:center;
+			align-items:center;
+            gap: 35px; /* Space between cards */
+            padding: 20px; /* Space for scrollbar if needed */
+        }
+
+        /* Individual Card Styling */
+        .date-card {
+    background-color: var(--card-bg);
+    border-radius: 18px;
+    box-shadow: 0 10px 20px var(--shadow-color);
+    width: 280px; /* Fixed width */
+    height: 250px; /* Fixed height */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+    flex-shrink: 0;
+    position: relative;
+    padding: 65px 20px 25px 20px; /* Top padding for icon space */
+    box-sizing: border-box;
+    justify-content: space-between; /* Pushes underline to bottom */
+}
+
+        .date-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px var(--shadow-hover-color);
+        }
+
+        /* Icon Styling (The small maroon box) */
+        .date-card .icon {
+            width: 60px; /* Larger icon area */
+            height: 60px;
+            background-color: var(--primary-red);
+            border-radius: 15px; /* Slightly rounded corners for the "box" shape */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for icon */
+            /* Positioning the icon outside the card */
+            position: absolute;
+            top: -30px; /* Half of its height above the top edge of the card */
+            left: 50%; /* Center horizontally */
+            transform: translateX(-50%); /* Adjust to truly center */
+            z-index: 10; /* Ensure it stays above other content */
+        }
+
+        .date-card .icon i {
+            color: white;
+            font-size: 2.2em; /* Ensure icon is a good size within its box */
+        }
+
+        .date-card h3 {
+            color: var(--primary-red);
+            font-size: 1.55em;
+            font-weight: 600;
+            margin-top: 0; /* Reset margin */
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+
+        .date-card p {
+    color: var(--text-dark);
+    font-size: 1.25em;
+    font-weight: 700;
+    margin: 0;
+    text-align: center;
+    line-height: 1.4;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-height: 3.5em; /* Roughly two lines */
+}
+
+        /* Underline at the bottom of the card */
+        .date-card .underline {
+            width: 70px;
+            height: 4px;
+            background-color: var(--primary-red);
+            border-radius: 2px;
+            margin-top: auto;
+        }
+
+        /* Media Queries (only for font sizing/padding, NOT for layout wrapping) */
+        @media (max-width: 1200px) {
+            .cards-container {
+                gap: 25px;
+            }
+            .date-card {
+                min-width: 240px;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .section-header h1 {
+                font-size: 2.4em;
+            }
+            .section-header p {
+                font-size: 1.05em;
+            }
+            /* Adjust overall padding if needed */
+            .important-dates-section {
+                padding-top: 50px;
+                padding-bottom: 50px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-header h1 {
+                font-size: 2em;
+            }
+            .section-header p {
+                font-size: 1em;
+            }
+            .important-dates-section {
+                padding: 40px 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section-header h1 {
+                font-size: 1.8em;
+            }
+            .section-header p {
+                font-size: 0.9em;
+            }
+            .date-card {
+                min-width: 220px;
+                padding: 25px 15px;
+                padding-top: 65px; /* Maintain padding for icon */
+            }
+            .date-card .icon {
+                width: 50px;
+                height: 50px;
+                top: -25px; /* Adjust top for smaller icon */
+            }
+            .date-card .icon i {
+                font-size: 2em;
+            }
+            .date-card h3 {
+                font-size: 1.3em;
+            }
+            .date-card p {
+                font-size: 1.1em;
+            }
+        }
+        /* --- Call for Papers Section --- */
+        .theme {
+        background-color: #f7f7f7;
+        font-family: 'Roboto', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+        margin: 0;
+        padding-top: 50px;
+    }
+
+    .theme-container {
+        width: 90%;
+        max-width: 800px;
+        padding: 20px;
+    }
+
+   
+
+    .accordion-item {
+        background-color: #ffffff;
+        border: 1px solid #7c1a1f;
+        border-radius: 5px;
+        margin-bottom: 20px;
+        overflow: hidden;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: box-shadow 0.3s ease;
+    }
+
+    .accordion-item:hover {
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .accordion-header-wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 25px;
+        cursor: pointer;
+    }
+
+    .accordion-header {
+        color: #7c1a1f;
+        font-size: 1.2rem;
+        font-weight: 600;
+    }
+
+    .accordion-arrow {
+        color: #7c1a1f;
+        font-size: 1.2rem;
+        line-height: 1;
+        transition: transform 0.3s ease;
+    }
+
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease-in-out, padding 0.4s ease-in-out;
+        background-color: #fcfcfc;
+        padding: 0 25px;
+    }
+
+    .accordion-content ul {
+        list-style-type: disc;
+        padding-left: 20px;
+        margin: 0;
+    }
+
+    .accordion-content li {
+        color: #4a4a4a;
+        margin-bottom: 8px;
+        font-size: 1.1rem;
+    }
+
+    /* Show on hover */
+    .accordion-item:hover .accordion-content {
+        max-height: 500px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .accordion-item:hover .accordion-arrow {
+        transform: rotate(180deg);
+    }
+	
+        /* --- Contact Section --- */
+        .incharge-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 50px;
+        }
+
+        .incharge-card {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            width: 350px; /* Wider card for contact info */
+            text-align: center;
+            padding: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .incharge-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .incharge-card img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--accent-gold); /* Gold border for profile pic */
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .incharge-card h3 {
+            font-family: 'Lora', serif;
+            color: var(--primary-maroon);
+            font-size: 2rem; /* Larger for names */
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .incharge-card p {
+            font-size: 1.15rem;
+            color: var(--light-text);
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        .incharge-card .contact-info p {
+            font-size: 1rem;
+            color: var(--dark-text);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .incharge-card .contact-info p a {
+            color: var(--primary-maroon);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .incharge-card .contact-info p a:hover {
+            color: var(--accent-gold);
+            text-decoration: underline;
+        }
+
+        .incharge-card .contact-info i {
+            color: var(--accent-gold);
+            font-size: 1.1rem;
+        }
+
+        .contact-address {
+            text-align: center;
+            font-size: 1.15rem;
+            color: var(--light-text);
+            margin-top: 60px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        .contact-address i {
+            color: var(--primary-maroon);
+            margin-right: 10px;
+            font-size: 1.25rem;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--footer-dark);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.95rem;
+            margin-top: 80px; /* Space above footer */
+            line-height: 1.6;
+        }
+
+        footer p {
+            margin-bottom: 8px;
+        }
+
+        /* --- Lightbox for Image Preview (Optional) --- */
+        #lightbox-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.85);
+            display: none; /* Hidden by default */
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+            cursor: zoom-out;
+        }
+
+        #lightbox-content {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 992px) {
+            .split-header {
+                flex-direction: column;
+                height: auto; /* Allow height to adjust */
+                padding-bottom: 10px; /* Padding below nav on smaller screens */
+            }
+
+            .split-header .left,
+            .split-header .right {
+                width: 100%;
+                justify-content: center;
+                padding: 10px 20px;
+            }
+
+            .split-header .left {
+                padding-bottom: 0;
+            }
+
+            .split-header .right {
+                padding-top: 0;
+            }
+
+            body {
+                padding-top: calc(var(--header-height) + 60px); /* Adjust for stacked header */
+            }
+
+            .club-banner h1 {
+                font-size: 4rem;
+            }
+
+            .club-banner p {
+                font-size: 1.5rem;
+            }
+
+            .section h2 {
+                font-size: 3rem;
+            }
+`
+            .section .intro-text {
+                font-size: 1.1rem;
+            }
+
+            .about-flex {
+                flex-direction: column;
+                gap: 50px;
+            }
+
+            .about-image {
+                flex: 0 0 auto; /* Allow image to shrink/grow */
+                max-width: 600px; /* Constrain max width on medium screens */
+                width: 150%;
+                hieght:80%;
+            }
+
+            .club-card {
+                width: 280px; /* Smaller cards on medium screens */
+            }
+
+            .events-title {
+                font-size: 3rem;
+            }
+
+            .events-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .event-item {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 20px;
+            }
+
+            .event-date {
+                margin-right: 0;
+                margin-bottom: 15px;
+                width: 80px;
+                height: 80px;
+            }
+
+            .event-date .day {
+                font-size: 2rem;
+            }
+
+            .event-details .event-heading {
+                font-size: 1.4rem;
+            }
+
+            .event-details .event-description {
+                font-size: 0.95rem;
+            }
+
+            .cfp-header-top {
+                font-size: 1.8rem;
+            }
+
+            .cfp-title {
+                font-size: 3rem;
+            }
+
+            .cfp-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .person-card {
+                width: calc(50% - 20px); /* Two cards per row */
+            }
+
+            .incharge-card {
+                width: calc(50% - 25px); /* Two cards per row */
+                padding: 25px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar-brand img {
+                height: 60px;
+            }
+
+            .split-header .nav-link {
+                padding: 10px 0;
+                margin: 0;
+                text-align: center;
+            }
+
+            .club-banner {
+                padding: 100px 15px;
+            }
+
+            .club-banner h1 {
+                font-size: 3rem;
+            }
+
+            .club-banner p {
+                font-size: 1.2rem;
+            }
+
+            .section {
+                padding: 70px 15px;
+            }
+
+            .section h2 {
+                font-size: 2.5rem;
+                margin-bottom: 30px;
+            }
+
+            .section h2::after {
+                width: 100px;
+                height: 5px;
+            }
+
+            .section .intro-text {
+                font-size: 1rem;
+                margin-bottom: 40px;
+            }
+
+            .about-text {
+                max-width: 100%;
+            }
+
+            .about-text p {
+                font-size: 1rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .cta-buttons .learn {
+                width: 100%;
+                max-width: 300px;
+                font-size: 1rem;
+            }
+
+            .speakers-container {
+                gap: 30px;
+            }
+
+            .club-card {
+                width: 90%; /* Almost full width on smaller phones */
+                max-width: 320px; /* Maintain max-width */
+            }
+
+            .events-title {
+                font-size: 2.5rem;
+            }
+
+            .events-subtitle {
+                font-size: 1rem;
+                margin-bottom: 40px;
+            }
+
+            .event-item {
+                padding: 15px;
+            }
+
+            .event-date {
+                width: 70px;
+                height: 70px;
+                margin-bottom: 10px;
+            }
+
+            .event-date .day {
+                font-size: 1.8rem;
+            }
+
+            .event-details .event-heading {
+                font-size: 1.25rem;
+            }
+
+            .cfp-header-top {
+                font-size: 1.5rem;
+                margin-bottom: 40px;
+            }
+
+            .cfp-title {
+                font-size: 2.5rem;
+            }
+
+            .cfp-subtitle {
+                font-size: 1rem;
+            }
+
+            .person-card {
+                width: 90%; /* Single column for CFP cards */
+                max-width: 350px;
+            }
+
+            .incharge-card {
+                width: 90%; /* Single column for contact cards */
+                max-width: 350px;
+            }
+
+            .contact-address {
+                font-size: 1rem;
+                margin-top: 40px;
+            }
+
+            footer {
+                padding: 30px 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .club-banner h1 {
+                font-size: 2.5rem;
+            }
+
+            .club-banner p {
+                font-size: 1rem;
+            }
+
+            .section h2 {
+                font-size: 2rem;
+            }
+
+            .events-title {
+                font-size: 2rem;
+            }
+
+            .event-details .event-heading {
+                font-size: 1.1rem;
+            }
+        }
+            /* Conference Specific Colors */
+        /* --- Section Container for Topics --- */
+       
+        .topics-sectionbody {
+            font-family: 'Montserrat', sans-serif;
+            background: var(--body-gradient); /* Apply gradient background */
+            color: var(--dark-text); /* Fallback text color */
+            line-height: 1.6;
+            min-height: 110vh; /* Ensure it takes full viewport height(for navigation) */
+            overflow-x: hidden; /* Prevent horizontal scroll */
+            display: flex; /* For centering the section on the page */
+            justify-content: center; /* Center horizontally */
+            align-items: center; /* Center vertically */
+            padding: 35px 15px; /* Overall padding for the body */
+            border-top: 4px solid var(--accent-gold); /* Gold line below image */
+
+        }
+
+        .topics-section {
+            width: 500%;
+            max-width: 1400px; /* Max width for the entire section */
+            padding: 40px 20px; /* Padding inside the section */
+            background-color: var(--card-container-bg); /* White background for the section itself */
+            border-radius: 25px; /* More rounded section */
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18); /* Deeper shadow for the whole section */
+            text-align: center;
+            border-top: 4px solid var(--accent-gold); /* Gold line below image */
+
+
+           
+        }
+.topics-section-column {
+            width: 100%;
+            max-width:420px; /* Max width for the entire section */
+            padding: 40px 20px; /* Padding inside the section */
+            background-color: var(--card-container-bg); /* White background for the section itself */
+            border-radius: 25px; /* More rounded section */
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18); /* Deeper shadow for the whole section */
+            text-align: center;
+            display: flex; /* For centering the section on the page */
+            justify-content: center; /* Center horizontally */
+            align-items: center; /* Center vertically */
+            height:500px;
+
+
+           
+        }
+
+
+
+        .topics-section h2 {
+            font-family: 'Lora', serif;
+            color: var(--primary-maroon);
+            font-size: 3.8rem; /* Large section title */
+            font-weight: 700;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 15px;
+            letter-spacing: 1px;
+            display: inline-block; /* Allows underline to fit content */
+        }
+
+        .topics-section h2::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 120px; /* Underline width */
+            height: 6px;
+            background-color: var(--accent-gold);
+            border-radius: 4px;
+        }
+
+        .topics-section .intro-text {
+            font-size: 1.35rem;
+            color: var(--dark-text);
+            margin: 0 auto 60px auto; /* Centered, more space below */
+            max-width: 750px;
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        /* --- Main Topics Grid Container --- */
+        .topics-grid { /* Renamed from .topics-container to avoid confusion with overall section container */
+            display: flex;
+            flex-wrap: wrap;
+            gap: 35px; /* Increased space between columns */
+            justify-content: center;
+            width: 100%; /* Take full width of parent section */
+            padding: 0; /* No internal padding here, handled by column padding */
+        }
+
+        /* --- Individual Column Styling (Uniform Size) --- */
+        .topics-column {
+            /* flex-basis for uniform width, accounting for gap and total max-width */
+            flex: 0 0 calc((100% - (2 * 35px)) / 3); /* For 3 columns with 35px gap between them */
+            min-width: 390px; /* Minimum width before wrapping to ensure content fits */
+            
+            background-color: var(--card-container-bg);
+            border-radius: 18px; /* More rounded corners */
+            box-shadow: 0 10px 30px var(--card-shadow-base); /* Deeper shadow */
+            padding: 30px; /* More padding */
+            display: flex;
+            flex-direction: column;
+            gap: 25px; /* Increased space between topic items within a column */
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effect for columns */
+        }
+
+        .topics-column:hover {
+            transform: translateY(-8px); /* Subtle lift */
+            box-shadow: 0 18px 45px var(--card-shadow-hover); /* Deeper shadow on hover */
+        }
+
+        /* --- Topic Item Card Styling --- */
+        .topic-item {
+            display: flex;
+            align-items: center;
+            border-radius: 12px; /* Slightly more rounded */
+            padding: 20px 25px; /* More padding */
+            min-height: 80px; /* ENSURES ALL TOPIC ITEMS ARE THE SAME HEIGHT */
+            font-size: 1.1rem; /* Slightly larger font */
+            font-weight: 600; /* Bolder text */
+            transition: all 0.3s ease; /* Smooth hover effects for all properties */
+            cursor: pointer; /* Indicate interactivity */
+            position: relative;
+            overflow: hidden; /* For gradient overlay */
+        }
+
+        .topic-item::before { /* Subtle overlay on hover */
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.1);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 1;
+        }
+
+        .topic-item:hover::before {
+            opacity: 1;
+        }
+
+        .topic-item i {
+            margin-right: 18px; /* More space between icon and text */
+            font-size: 1.6rem; /* Larger icon size */
+            flex-shrink: 0;
+            position: relative; /* For z-index over overlay */
+            z-index: 2;
+            transition: transform 0.3s ease; /* Icon animation on hover */
+        }
+
+        .topic-item:hover i {
+            transform: scale(1.1); /* Pop effect for icon */
+        }
+
+        .topic-item span {
+            position: relative; /* For z-index over overlay */
+            z-index: 2;
+            color: inherit; /* Ensure text color is inherited from theme */
+        }
+
+        /* --- Alternating Themes --- */
+        /* Maroon Theme: Maroon background, White text */
+        .topic-item.maroon-theme {
+            background-color: var(--primary-maroon);
+            color: white;
+            box-shadow: none; /* No extra shadow on maroon to distinguish */
+        }
+        .topic-item.maroon-theme i {
+            color: var(--accent-gold); /* Icons in gold for contrast on maroon */
+        }
+        .topic-item.maroon-theme:hover {
+            box-shadow: 0 8px 25px rgba(0,0,0,0.25); /* Subtle shadow on hover */
+        }
+
+        /* White Theme: White background, Maroon text with enhanced shadow */
+        .topic-item.white-theme {
+            background-color: var(--card-container-bg);
+            color: var(--primary-maroon);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Default shadow for white box */
+        }
+        .topic-item.white-theme i {
+            color: var(--primary-maroon); /* Icons in maroon on white */
+        }
+        .topic-item.white-theme:hover {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Enhanced shadow on hover for white box */
+        }
+
+
+        /* --- Responsive Adjustments --- */
+        @media (max-width: 1200px) {
+            .topics-section {
+                padding: 50px 25px;
+            }
+            .topics-grid {
+                gap: 25px;
+            }
+            .topics-column {
+                flex-basis: calc((100% - (2 * 25px)) / 3); /* Adjust flex-basis for new gap */
+                min-width: 300px;
+                padding: 30px;
+            }
+            .topics-section h2 {
+                font-size: 3.2rem;
+            }
+            .topics-section .intro-text {
+                font-size: 1.25rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .topics-section {
+                padding: 40px 20px;
+            }
+            .topics-grid {
+                gap: 20px;
+            }
+            .topics-column {
+                /* On tablets, let them be two columns */
+                flex-basis: calc((100% - 20px) / 2); /* Two columns with 20px gap */
+                min-width: 300px; /* Ensure they don't get too small before stacking */
+                padding: 25px;
+            }
+            .topic-item {
+                font-size: 1.05rem;
+                padding: 16px 20px;
+            }
+            .topic-item i {
+                font-size: 1.5rem;
+                margin-right: 15px;
+            }
+            .topics-section h2 {
+                font-size: 2.8rem;
+                margin-bottom: 20px;
+            }
+            .topics-section h2::after {
+                width: 100px;
+                height: 5px;
+            }
+            .topics-section .intro-text {
+                font-size: 1.15rem;
+                margin-bottom: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 30px 15px;
+            }
+            .topics-section {
+                padding: 30px 15px;
+                box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1); /* Slightly reduced shadow for mobile */
+            }
+            .topics-grid {
+                flex-direction: column; /* Stack columns vertically */
+                gap: 20px; /* Space between stacked columns */
+            }
+            .topics-column {
+                width: 100%; /* Full width for stacked columns */
+                flex-basis: auto; /* Revert flex-basis to auto for full width */
+                min-width: unset; /* Remove min-width restriction */
+                padding: 20px;
+            }
+            .topics-section h2 {
+                font-size: 2.2rem;
+                margin-bottom: 15px;
+            }
+            .topics-section h2::after {
+                width: 80px;
+                height: 4px;
+            }
+            .topics-section .intro-text {
+                font-size: 1rem;
+                margin-bottom: 30px;
+            }
+             /* Adjust shadows for mobile, make them slightly less pronounced */
+            .topic-item.white-theme {
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            }
+            .topic-item.white-theme:hover {
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            }
+            .topic-item.maroon-theme:hover {
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 20px 10px;
+            }
+            .topics-section {
+                padding: 20px 10px;
+            }
+            .topics-column {
+                padding: 15px;
+            }
+            .topic-item {
+                font-size: 0.95rem;
+                padding: 12px 15px;
+            }
+            .topic-item i {
+                font-size: 1.3rem;
+                margin-right: 10px;
+            }
+        }
+
+
+
+/* Styling for the main heading of the Organizing Committee section */
+#committee-section h2 { /* Or use .committee-heading if you added the class to HTML */
+    font-family:Algerian; /* Or a similar elegant font */
+    font-size: 4em; /* Large font size */
+	font-weight:300;
+    color: #8B0000; /* Dark red/maroon color */
+    text-align: center;
+    width: 100%; /* Make heading take full width */
+    margin-bottom: 30px; /* Space below heading for the underline */
+    padding-bottom: 30px; /* Space for the underline */
+    position: relative; /* For the underline effect */
+}
+
+/* Underline effect for the Organizing Committee heading */
+#committee-section h2::after { /* Or use .committee-heading::after */
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 130px; /* Length of the underline */
+    height: 7px;
+    background-color: #DAA520; /* Golden/yellow color for the underline */
+    border-radius: 2px;
+}
+
+/* Make sure to adjust the margin-bottom of the parent div if needed */
+/* The .mb-5 class on the parent div might add extra space. */
+/* If you find double spacing, you might remove .mb-5 from the HTML or reduce its value. */
+.text-center.mb-5 {
+    margin-bottom: 30px; /* Adjust if needed to prevent double spacing with h2's margin-bottom */
+}
+
+/* Keep your existing CSS for other parts of the committee section */
+/* ... (your .container, .text-center, .vertical-stack, etc. rules) ... */
+    .mb-4 {
+      margin-bottom: 1.5rem;
+    }
+
+   
+    #committee-section {
+  scroll-margin-top: 80px; /* Adjust this value based on your fixed header's height */
+}
+    /* Styles for strictly vertical stacking of Chief Patron, Conference Chair, and Dr. Mahendran */
+    .vertical-stack {
+      display: flex;
+      flex-direction: column; /* This forces vertical stacking */
+      align-items: center; /* Centers items horizontally within the column */
+      gap: 40px; /* Space between the main vertical items */
+      margin-bottom: 40px; /* Space before the next section */
+    }
+
+    .vertical-member {
+      text-align: center;
+      margin-bottom: 20px; /* Added space between individual vertical members */
+    }
+
+    .volunteer-image {
+      width: 190px;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .custom-block-body {
+      margin-top: 15px;
+    }
+
+    .section-padding {
+      padding: 40px 0;
+    }
+
+    /* Styles for secretaries and coordinators - displayed in rows */
+    .role-row {
+      display: flex;
+      flex-wrap: wrap; /* Allows wrapping on smaller screens */
+      justify-content: center;
+      gap: 40px; /* Space between members in the row */
+      margin-bottom: 40px; /* Space before the next section */
+      text-align: center; /* Center the entire row of members */
+    }
+
+    .role-member {
+      text-align: center;
+      flex: 0 0 auto; /* Prevent stretching */
+    }
+
+    /* General styles for the item columns, now that they are more broadly used */
+    .item-columns {
+      text-align: center;
+      width: 200px; /* Maintain consistent width for these blocks */
+    }
+
+    .item-columns img {
+      width: 190px;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    .item-columns strong {
+      font-size: 16px;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .item-columns div {
+      font-size: 14px;
+    }
+
+/* Basic Reset & Body Styles (Adjust as needed for your site) */
+        footerbody {
+            margin: 0;
+            font-family: Arial, sans-serif; /* Or your preferred font-family */
+            line-height: 1.6;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Example main content to push footer down */
+        .main-content {
+            flex-grow: 1;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.2em;
+            color: #555;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* --- Footer Styles --- */
+        footer {
+            background-color:#aca9ac; /* Your chosen footer background color */
+            color: #ffffff; /* Set a default white color for all text in the footer */
+            padding: 25px 2px; /* Decreased horizontal padding */
+            font-size: 0.95em;
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer-container {
+            max-width: 1400px; /* Increased max-width */
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 20px;
+        }
+
+        /* Headings within footer sections */
+        .footer-section h3 {
+            color: #ffffff; /* Ensure headings are white */
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            padding-bottom: 8px;
+        }
+
+        /* Paragraphs within footer sections (inherited from footer or explicitly set) */
+        .footer-section p {
+            margin-bottom: 10px;
+            line-height: 1.5;
+            color: #ffffff; /* Explicitly set paragraph text to white */
+        }
+
+        /* Links within footer */
+        .footer-section a {
+            color: #ffffff; /* Set default link color to white */
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: #f0f0f0; /* Slightly off-white on hover for links */
+            text-decoration: underline;
+        }
+
+        /* List styles (for quick links) */
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 8px;
+        }
+
+        /* --- Logo Styling --- */
+        .footer-branding {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .footer-branding .conference-logo,
+        .footer-branding .college-logo {
+            max-width: 250px;
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 10px; /* Added for curved edges */
+        }
+
+        .footer-branding .college-logo {
+            margin-top: 10px;
+        }
+
+        /* --- Social Media Icons (SVG Specific Styling) --- */
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+            color: #ffffff; /* Ensures any direct text inside is white, though not typically used for icons */
+            width: 300px; /* Increased width */
+			align-items: flex-start;
+			justify-content:2px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 35px;
+            transition: transform 0.3s ease, fill 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            transform: translateY(-5px);
+        }
+
+        .social-icons svg {
+            width: 100%;
+            height: 100%;
+            fill: #ffffff; /* Set default color of the SVG icons to white */
+            transition: fill 0.3s ease;
+        }
+
+        /* Hover effect for SVG fill color (subtle change on hover) */
+        .social-icons a:hover svg {
+            fill: #f0f0f0; /* Slightly off-white on hover for icons */
+        }
+
+        /* --- Responsive Design (Media Queries) --- */
+
+        /* For Tablets and smaller desktops (e.g., 992px) */
+        @media (max-width: 992px) {
+            .footer-section {
+                min-width: 200px;
+                flex-basis: calc(50% - 15px);
+            }
+
+            .footer-container {
+                justify-content: center;
+            }
+        }
+
+        /* For Mobile Devices (e.g., 768px and below) */
+        @media (max-width: 768px) {
+            footer {
+                padding: 30px 15px;
+            }
+
+            .footer-section {
+                flex-basis: 100%;
+                text-align: center;
+                margin-bottom: 25px;
+            }
+
+            .footer-section:last-child {
+                margin-bottom: 0;
+            }
+
+            .footer-section h3 {
+                text-align: center;
+            }
+
+            .footer-branding {
+                align-items: center;
+            }
+
+            .social-icons {
+                justify-content: center;
+                width: auto; /* Reset width for smaller screens to allow natural flow */
+            }
+        }
+
+        /* Even smaller mobiles (e.g., 480px) if needed for fine-tuning */
+        @media (max-width: 480px) {
+            .footer-section h3 {
+                font-size: 1.1em;
+            }
+
+            .footer-branding .conference-logo,
+            .footer-branding .college-logo {
+                max-width: 120px;
+            }
+        }
+		
+		
+		/*commitee*/
+		:root {
+    --maroon: #800000;
+    --white: #ffffff;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--white);
+    color: var(--maroon);
+    margin: 0;
+   padding: 0;
+  }
+
+  .a-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    justify-content: space-between;
+  }
+
+  .a-committee {
+    flex: 1 1 45%;
+    background-color: rgba(128, 0, 0, 0.05);
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .a-committee h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--maroon);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid rgba(128, 0, 0, 0.3);
+    vertical-align: top;
+	font-weight:600;
+  }
+
+  th {
+    background-color: rgba(128, 0, 0, 0.15);
+    font-weight: bold;
+  }
+
+  td:first-child {
+    white-space: nowrap;
+  }
+
+  @media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+    }
+
+    .a-committee {
+      flex: 1 1 100%;
+    }
+  }
+  /* guidelines*/
+
+
+guide{
+Display:flex;
+      text-align: center;
+	  
+	  align-items:center;
+}
+
+
+    guide h1 {
+	Display:flex;
+      text-align: center;
+	  
+	  align-items:center;
+      font-size: 50px;
+	  font-weight:500;
+      color: #800000;
+      text-shadow: 2px 2px #fff;
+      letter-spacing: 2px;
+      margin-top: 40px;
+      position: relative;
+    }
+
+    guide h1::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 5px;
+      background-color: #d4af37;
+      margin: 15px auto 30px auto;
+      border-radius: 10px;
+    }
+
+    .g-container {
+      max-width: 800px;
+      margin: 0 auto 80px;
+      padding: 0 20px;
+    }
+
+    .section-box {
+      background-color: #fff;
+      border: 2px solid #800000;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      margin-bottom: 40px;
+    }
+
+    .section-box h2 {
+      color: #800000;
+      font-size: 24px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    ul.guidelines {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    ul.guidelines li {
+      background-color: #f4eeef;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+	  font-weight:500;
+    }
+
+    ul.guidelines li:hover {
+      transform: translateY(-2px);
+      background-color:  #f9f9f9;
+      box-shadow: 0 4px 10px rgba(128, 0, 0, 0.2);
+    }
+
+    a {
+      color: #b30000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+	
+	
+	/* fees */
+	
+    .registration-wrapper {
+      max-width: 750px;
+      margin: auto;
+      background: white;
+      padding: 1.3rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow-x: auto;
+    }
+
+    .registration-title {
+      text-align: center;
+      color: maroon;
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 1.2rem;
+      position: relative;
+    }
+
+    .registration-title::after {
+      content: "";
+      width: 70px;
+      height: 4px;
+      background:#d4af37;;
+      display: block;
+      margin: 0.4rem auto 0;
+      border-radius: 2px;
+    }
+
+    .registration-table {
+      width: 100%;
+      table-layout: auto;
+      border-collapse: collapse;
+      margin-top: 0.4rem;
+      text-align: center;
+      font-size: 1.05rem;
+    }
+
+    .registration-table thead th {
+      background-color: maroon;
+      color: white;
+      padding: 0.2rem;
+      border: 1px solid #fff;
+      white-space: nowrap;
+    }
+
+    .registration-table tbody td {
+      padding: 0.6rem;
+      border: 1px solid #eee;
+      white-space: nowrap;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .registration-table tbody tr:hover {
+      background-color: maroon;
+      color: white;
+    }
+
+    .registration-note {
+      font-size: 0.95rem;
+      text-align: center;
+      margin-top: 1.2rem;
+      color: maroon;
+    }
+ 
+	
+
+
+    </style>
+</head>
+
+<header>
+  <!-- Top Header with Image Logos -->
+  <div class="header-wrapper">
+  <div class="topheader">
+    <div class="left-logo">
+      <img src="14112024_-_03_1_-removebg-preview.png" alt="Left Logo">
+    </div>
+    <div class="center-logo">
+      <img src="tcelogo.png" alt="Center Logo">
+    </div>
+    <div class="right-logo">
+      <img src="c -logo.jpg" alt="Right Logo">
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    
+
+    <!-- Collapsible links -->
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#committee-section">Committees</a>
+      <a href="#speakers">Speakers</a>
+      <a href="programme.html">Programme</a>
+      <a href="#call-for-papers">Call for Papers</a>
+      <a href="#dates">Important Dates</a>
+      <a href="correctaccommadation.html">Accommodation</a>
+      <a href="madurai.html">Explore Madurai</a>
+      <a href="phygallery.html">Gallery</a>
+      <a href="#footer section">Contact Us</a>
+    </div>
+	<!-- First row: nav + hamburger + register -->
+    <div class="navbar-row">
+      <div class="hamburger" onclick="toggleMenu()">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+      <a href="register.html" class="register-btn">Register Here</a>
+    </div>
+  </div>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+
+</header>
+
+  <section class="hero-section" id="home">
+    <div class="slide active">
+      <img src="https://rctce2025.tce.edu/assets/images/TCE-Main-Building.webp" alt="Slide 1">
+
+    </div>
+	<div class="slide">
+      <img src="2025.JPG" alt="Slide 2">
+      <div class="overlay-year">2026</div>
+    </div>
+    
+		 <div class="slide">
+      <img src="homeimg.jpg" alt="Slide 3">
+      <div class="overlay-year">2026</div>
+    </div>
+    <div class="slide">
+      <img src="homeimg1.JPG" alt="Slide 4">
+      <div class="overlay-year">2026</div>
+    </div>
+
+	 
+	 <div class="slide">
+      <img src="INSPIRE, 2024-2.jpeg" alt="Slide 3">
+      <div class="overlay-year">2026</div>
+    </div>
+
+    <div class="hero-content">
+      <h1>International Conference</h1>
+        <h2><b>On</b><br>Materials for Electronics, Energy, Quantum and Biomedical Technologies</h2>
+      <div class="date">📅March 11-13, 2026</div>
+    </div>
+
+    <div class="controls">
+      <button onclick="prevSlide()">&#10094;</button>
+      <button onclick="nextSlide()">&#10095;</button>
+    </div>
+  </section>
+
+
+
+
+    <section class="section" id="about">
+    <div class="about-insititute-section">
+        <h2>About the Institute
+		</h2> <div class="about-content-columns">
+            <div class="insititute-image">
+                <img src="https://img.jagranjosh.com/images/2022/December/29122022/Thiagarajar-College-of-Engineering-TCE-Madurai-Campus-View-1.jpeg" alt="Institute Building">
+            </div>
+
+            <div class="insititute-details">
+                <p style="color: #000000;">Thiagarajar College of Engineering (TCE), established in 1957 by philanthropist Late Karumuttu Thiagarajan Chettiar, is a Government Aided Autonomous Institution affiliated with Anna University, Chennai, and approved by AICTE. TCE offers Undergraduate, Postgraduate, and Ph.D. programs in Engineering, Architecture, and Science. Situated in a serene, eco-friendly campus with state-of-the-art infrastructure, TCE embraces continuous reforms in teaching and learning processes. Key initiatives include Competency-Based Curriculum, Outcome-Based Education, and the adoption of the CDIO framework in 2018, providing hands-on training to students. In 2021, TCE introduced Massive Open Online Courses (MOOCs) to enhance digital learning.TCE maintains active collaborations with leading global organizations, resulting in industry-oriented curriculum design, advanced laboratories, professional training programs, internships, and placements. The institution also engages in sponsored research projects funded by AICTE, DST, DRDO, and UGC, supporting innovative technologies and advanced research facilities. TCE's dedication to excellence is further highlighted by the Thiagarajar Research Fellowship (TRF) for Ph.D. scholars and its NAAC accreditation with a CGPA of 3.56 (out of 4.0), earning an A++ Grade in Cycle 2.
+
+
+			</div>
+        </div>
+			
+        <div class="about-dept-section">
+        <h2>About the Department</h2>
+       <div class="dept-details">
+            <p style="color: #000000;">
+The Physics department was established in 1957. In 
+collaboration with another engineering department of 
+TCE, it offers a Ph.D. program in various specializations, 
+such as smart materials, thin film materials, and 
+Nanomaterials. The FIST program of DST, New Delhi, 
+supports the department. The department also 
+collaborates with industries, academic and professional 
+bodies and is actively engaged in many technology 
+development-sponsored projects.
+</p>
+            </div>
+        <div class="dept-image">
+            <img src="D:\conference project\logo(dept).jpg" alt="Image of the Conference Venue or relevant landmark">
+            </div>
+    </div>
+
+    
+    </div>
+
+</section>
+
+
+    
+
+	
+	<section class="section" id="about">
+    <div class="about-conference-section">
+        <h2>About the Conference</h2> <div class="about-content-columns">
+        
+
+            <div class="conference-details">
+                <p style="color: #000000;">&nbsp;    &nbsp;  &nbsp;  &nbsp;The scientific domain is advancing daily through the discovery of new materials, enabling technological progress from household devices to space endeavors, including coffee makers and lunar rocket launches at the Moon's South Pole. Innovations in new materials at the subatomic level are improving medicine delivery and tailored therapies, while quantum computers and supercomputers are outpacing other advancements. The International Conference on Materials for Electronic, Energy, Biomedical Technologies, Quantum, and Computing (MQUBIT) is a multidisciplinary event that gathers researchers, scientists, academics, and industry professionals globally to discuss recent advancements in Materials Science and Technology, including state-of-the-art Quantum Computing technology.<br><br>&nbsp;    &nbsp;  &nbsp;  &nbsp; MQUBIT holds substantial technical importance due to its convergence with multiple advanced research domains, such as flexible electronics and ultrafast computing. Conference attendees will have the opportunity to explore innovative research via keynote addresses, plenary sessions, invited talks, and both oral and poster presentations, thus linking theoretical findings with practical applications. The aims of this MQUBIT conference are threefold: (i) to promote science among young individuals, particularly Master's students, (ii) to motivate science students from diverse disciplines to participate in research within Materials Science, and (iii) to explore novel applications of Applied Materials Science pertinent to Quantum Computing that surpass the capabilities of Artificial Intelligence.</p>
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="speakers">
+    <h2>Keynote Speakers</h2>
+    <div class="speaker-grid">
+    <div class="speaker-card">
+      <div class="speaker-img" style="background-image: url('https://media.licdn.com/dms/image/v2/D4E03AQEnWz0ro1IhYw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1686772985032?e=2147483647&v=beta&t=qVAWEJKSnutGfP5XQ3WxGhXHPcijXdxsj3eqmBbsXLE');"></div>
+      <div class="speaker-info">
+	     <h5 class="card-title">
+              <a style="color:white;
+                        text-decoration: none; 
+                        transition: color 0.3s ease;" 
+						href="Prof. Arindam Ghosh.pdf">Prof. Arindam Ghosh</a>
+        </h5>
+        <p class="speaker-desc">Indian Institute of Science,Bengaluru</p>
+		<p class="speaker-desc">Domain: Quantum Materials</p>
+      </div>
+    </div>
+
+    <div class="speaker-card">
+      <div class="speaker-img" style="background-image: url('');"></div>
+      <div class="speaker-info">
+       
+		<h5 class="card-title">
+              <a style="color:white;color:white;
+                        text-decoration: none; 
+                        transition: color 0.3s ease;" 
+						href="https://www.linkedin.com/in/qhalid-fareed-8a66669/">XXXXXXXXXXXXX </a>
+        </h5>
+        <p class="speaker-desc">yyyyyyyyyyyyyy</p>
+			<p class="speaker-desc">Domain: Electronic Materials</p>
+      </div>
+    </div>
+
+    <div class="speaker-card">
+      <div class="speaker-img" style="background-image: url('https://kawazoe.mobility.niche.tohoku.ac.jp/members/kawazoe2017.jpg');"></div>
+      <div class="speaker-info">
+	    <h5 class="card-title">
+              <a style="color:white;color:white;
+                        text-decoration: none; 
+                        transition: color 0.3s ease;" 
+						href="Prof. Yoshiyuki KAWAZOE - Speaker Profile.pdf">Prof. Kawazoe Yoshiyuki</a>
+        </h5>
+        
+        <p class="speaker-desc">Tohoku University,Japan</p>
+		<p class="speaker-desc">Domain: Electronic Materials</p>
+      </div>
+    </div>
+
+    <div class="speaker-card">
+      <div class="speaker-img" style="background-image: url('https://www.umass.edu/engineering/sites/g/files/ijdqth166/files/styles/1_1_s/public/2022-06/Thayumanavan%2C%20Sankaran_Thayumanavan_MG_8986_1_0.jpeg?h=5e608c6e&itok=9ajJrer5');"></div>
+      <div class="speaker-info">
+	  <h5 class="card-title">
+              <a style="color:white;color:white;
+                        text-decoration: none; 
+                        transition: color 0.3s ease;" 
+						href="Prof Thayumanavan S.pdf">Prof. Thayumanavan S</a>
+        </h5>
+        
+        
+        <p class="speaker-desc">Univ Mass Amherst,USA</p>
+	<p class="speaker-desc">Domain: Biomedical Engineering</p>
+      </div>
+    </div>
+
+    <div class="speaker-card">
+      <div class="speaker-img" style="background-image: url('https://www.aonsa.org/wp-content/uploads/SMYusuf.jpg');"></div>
+      <div class="speaker-info">
+	  <h5 class="card-title">
+              <a style="color:white;color:white;
+                        text-decoration: none; 
+                        transition: color 0.3s ease;" 
+						href="Seikh Mohammad Yusuf.pdf">Prof. Yusuf S.M</a>
+        </h5>
+        
+        <p class="speaker-desc">BARC/UM-DAE CEBS,Mumbai</p>
+		<p class="speaker-desc">Domain: Nano Materials</p>
+      </div>
+    </div>
+
+    <div class="speaker-card">
+      <div class="speaker-img" style="background-image: url('Hari Srikanth,.jpg');"></div>
+      <div class="speaker-info">
+	  <h5 class="card-title">
+              <a style="color:white;color:white;
+                        text-decoration: none; 
+                        transition: color 0.3s ease;" 
+						href="Prof. Srikanth Hari.pdf">Prof. Hari Srikanth</a>
+        </h5>
+        
+        
+        <p class="speaker-desc">University of South Florida,USA</p>
+		<p class="speaker-desc">Domain: Electronic & Magnetic Materials</p>
+      </div>
+    </div>
+  </div>
+
+
+</section>
+
+
+
+
+<section class="section" id="speakers">
+    <h2>Prominent Speakers</h2>
+    <div class="speakers-container">
+        <div class="card club-card">
+            <img src="https://api.drreddys.com/themes/custom/reddy/images/Amutam.png" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Dr. Amuthan R </a>
+                </h5>
+                <p class="info-line">GE, USA</p>
+				<p class="info-line">Domain: Electronic Materials</p>
+			
+				
+				
+            </div>
+        </div>
+		        <div class="card club-card">
+            <img src="D:\conference project\J Arockiaraj.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Dr. Arockiaraj J</a>
+                </h5>
+                <p class="info-line">3M, Bengaluru</p>
+				<p class="info-line">Domain: Display Materials</p>
+			
+            </div>
+
+        </div>
+		<div class="card club-card">
+            <img src="https://apm.iitm.ac.in/peopleImage/0680a255b17d8fc5244e0da7a8128887.png" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="Prof.Arockiarajan-IITM.pdf">Prof. Arockiarajan A </a>
+                </h5>
+                <p class="info-line">IITM, Chennai</p>
+				<p class="info-line">Domain: Smart Materials</p>
+			
+            </div>
+
+        </div>
+
+
+
+<div class="card club-card">
+            <img src="Ashok Raichur.png" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="Ashok M Raichur.docx.pdf" >Prof. Ashok Raichur </a>
+                </h5>
+                <p class="info-line">IISc, Bengaluru </p>
+				<p class="info-line">Domain: Bio Materials</p>
+			
+			
+            </div>
+
+        </div>
+    
+
+
+
+
+		<div class="card club-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0fuTXALquBtHtoCOWExZ2SWKPms87ZKWnWo3RMnAWGBbTGGBMfGtJ4dKbvjvvfc-kgxc&usqp=CAU" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="">Dr. Fareed Qualid </a>
+                </h5>
+                <p class="info-line">TI, USA</p>
+				<p class="info-line">Domain: Semiconducting Materials</p>
+			
+            </div>
+
+        </div>
+		<div class="card club-card">
+            <img src="D:\conference project\franca.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Prof. Franca Albertini </a>
+                </h5>
+                <p class="info-line">IMEM-CNR, Italy</p>
+				<p class="info-line">Domain: Biomagnetic Materials</p>
+			
+            </div>
+
+        </div>
+	
+		<div class="card club-card">
+            <img src="https://dr.ntu.edu.sg/server/api/core/bitstreams/affded67-e16b-496c-9317-f2c258870eb4/content" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Prof. Huang Weimin </a>
+                </h5>
+                <p class="info-line">NTU, Singapore</p>
+				<p class="info-line">Domain: Shape Memory Materials</p>
+			
+            </div>
+
+        </div>
+		<div class="card club-card">
+            <img src="Iyakutti .png" class="card-img-top" alt="Speaker Dr. Emily Chen">
+			<h5 class="card-title">
+                    <a href= >Prof. Iyakutti K </a>
+                </h5>
+                <p class="info-line">SRMU, Chennai</p>
+				<p class="info-line">Domain: Energy Materials</p>
+			
+            </div>
+			
+		<div class="card club-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0fuTXALquBtHtoCOWExZ2SWKPms87ZKWnWo3RMnAWGBbTGGBMfGtJ4dKbvjvvfc-kgxc&usqp=CAU" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Dr. Janani A</a>
+                </h5>
+                <p class="info-line">IBM,Bengaluru</p>
+				<p class="info-line">Domain: Quantum Computing</p>
+			
+            </div>
+
+        </div>
+        
+		<div class="card club-card">
+            <img src="kk.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Dr. Kannan K </a>
+                </h5>
+                <p class="info-line">Pharma, USA</p>
+				<p class="info-line">Domain: Biomedical Technology</p>
+			
+            </div>
+
+        </div>
+		
+		<div class="card club-card">
+            <img src="krishna.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Prof. Krishnamoorthy K</a>
+                </h5>
+                <p class="info-line">CSIR-NCL, Pune</p>
+				<p class="info-line">Domain: Energy Materials</p>
+			
+            </div>
+
+        </div>
+		<div class="card club-card">
+            <img src="D:\conference project\murugavel.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Dr. Manivel Raja M </a>
+                </h5>
+                <p class="info-line">DMRL, Hyderabad</p>
+		<p class="info-line">Domain: Nano Materials</p>
+			
+            </div>
+
+        </div>
+		<div class="card club-card">
+            <img src="D:\conference project\mattews.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Dr. Matthews Jose</a>
+                </h5>
+                <p class="info-line">INRIA, France</p>
+				<p class="info-line">Domain: Quantum Computing</p>
+			
+            </div>
+
+        </div>
+		<div class="card club-card">
+            <img src="https://www.robinson.msm.cam.ac.uk/sites/default/files/styles/inline/public/images/profile/973245d1-c5f2-4f9b-a640-ccd8759946bb.jpeg?itok=aEZ-dBdH" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="pdf folder\Prof. Dr. Mehmet Egilmez.pdf">Prof. Mehmet Egilmez*</a>
+                </h5>
+                <p class="info-line">AUS, Sharjah</p>
+			<p class="info-line">Domain: Energy Materials</p>
+			
+            </div>
+
+        </div>
+	    
+		<div class="card club-card">
+            <img src="https://murugalab.com/images/profmurugavel-pic.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Prof. Murugavel P </a>
+                </h5>
+                <p class="info-line">IITM, Chennai</p>
+				<p class="info-line">Domain: Electronic Materials</p>
+			
+            </div>
+
+        </div>
+
+<div class="card club-card">
+            <img src="Murugavel S .png" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="Prof. S Murugavel .pdf">Prof. Murugavel S </a>
+                </h5>
+                <p class="info-line">UD, Delhi</p>
+				<p class="info-line">Domain: Nano Materials</p>
+			
+            </div>
+
+        </div>
+
+		<div class="card club-card">
+            <img src="https://www.cecri.res.in/Portals/0/profile/avatar/40247.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Prof. Murugan P</a>
+                </h5>
+                <p class="info-line">CSIR-CECRI, Karaikudi </p>
+				<p class="info-line">Domain: Electronic Materials</p>
+			
+				
+            </div>
+
+        </div>
+		<div class="card club-card">
+            <img src="https://www.iitg.ac.in/storage/faculty/6300faculty.JPG" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href= >Prof. Perumal A </a>
+                </h5>
+                <p class="info-line">IITG, Gandhinagar</p>
+				<p class="info-line">Domain: Magnetic Materials</p>
+			
+            </div>
+
+        </div>
+		
+		<div class="card club-card">
+            <img src="ratnamala.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="https://www.iitg.ac.in/iitg_faculty_details?fac=ejVRTlh1RklFTlNPQmJhMHE4Yy9ydz09">Prof. Ratnamala C </a>
+                </h5>
+                <p class="info-line">IITD, New Delhi</p>
+				<p class="info-line">Domain: Ferroelectric Materials</p>
+			
+            </div>
+
+        </div>
+        <div class="card club-card">
+            <img src="https://iitbhu.ac.in/sites/default/files/styles/medium/public/pictures/2024-04/jic_coordinator.png?itok=B-wX7xer" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="Dr Sanjay Singh.pdf">Prof. Sanjay Singh</a>
+                </h5>
+                <p class="info-line">IITBHU, Varanasi</p>
+				<p class="info-line">Domain: Nano Materials</p>
+			
+            </div>
+
+        </div>
+
+        <div class="card club-card">
+            <img src="sankar.png" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="Dr. Raman Sankar..pdf">Prof. Sankar R </a>
+                </h5>
+                <p class="info-line">AS, Taiwan</p>
+				<p class="info-line">Domain: Electronic Materials</p>
+			
+            </div>
+        </div>
+
+<div class="card club-card">
+            <img src="sethuram.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="Prof Sethuraman.pdf">Prof. Sethuraman K </a>
+                </h5>
+                <p class="info-line">CUTN, Thiruvaru</p>
+			<p class="info-line">Domain: Electronic Materials</p>
+			
+            </div>
+        </div>
+        <div class="card club-card">
+            <img src="https://www.sciencepyramid.co.in/wp-content/uploads/2023/09/somitra-sanadhya-2.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="Prof Somithra Sanadhya.pdf">Prof. Somitra Sanadhya </a>
+                </h5>
+                <p class="info-line">IITJ, Jodhpur</p>
+			<p class="info-line">Domain: Quantum Computing</p>
+			
+            </div>
+        </div>
+
+        <div class="card club-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0fuTXALquBtHtoCOWExZ2SWKPms87ZKWnWo3RMnAWGBbTGGBMfGtJ4dKbvjvvfc-kgxc&usqp=CAU" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="https://www.singaporetech.edu.sg/directory/faculty/sundararajan-sundar-thirumalai">Prof. Sundar T </a>
+                </h5>
+                <p class="info-line">SIT, Singapore</p>
+				<p class="info-line">Domain: Nano Materials</p>
+			
+            </div>
+        </div>
+
+        <div class="card club-card">
+            <img src="https://www.jncasr.ac.in/sites/default/files/Faculty-Profile/2021-02/sir.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="Prof. A. Sundaresan.pdf">Prof. Sundaresan A </a>
+                </h5>
+                <p class="info-line">JNCASR, Bangaluru</p>
+				<p class="info-line">Domain: Supercond. Materials</p>
+			
+            </div>
+        </div>
+
+        <div class="card club-card">
+            <img src="https://phy.iiserb.ac.in/img/team/surajit.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="https://phy.iiserb.ac.in/faculty_details?surajit">Prof. Surajit Saha </a>
+                </h5>
+                <p class="info-line">IISER, Bhopal</p>
+			<p class="info-line">Domain: Electronic Materials</p>
+			
+            </div>
+        </div>
+
+        <div class="card club-card">
+            <img src="https://www.phy.iitb.ac.in/sites/www.phy.iitb.ac.in/files/styles/medium/public/employees/K%20G%20SURESH.jpg?itok=ijppJlr2" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="pdf folder\Prof. K. G. Suresh.pdf">Prof. Suresh K.G</a>
+                </h5>
+                <p class="info-line">IITB, Mumbai</p>
+				<p class="info-line">Domain: Magenetic Materials</p>
+			
+            </div>
+        </div>
+
+        <div class="card club-card">
+            <img src="https://www.iitism.ac.in/storage/FacultyDetails/IMG_173858713367a0bbfd8e7c5.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="Prof. R. Thangavel.pdf">Prof. Thangavel R </a>
+                </h5>
+                <p class="info-line"> IITD, Dhanbad</p>
+				<p class="info-line">Domain: Semicond. Materials</p>
+			
+            </div>
+        </div>
+
+ 
+
+
+ 
+    </div>
+
+</section>
+
+
+<section class="section" id="speakers">
+    <h2>Pre conference WorkShop</h2>
+	<h3 style="font-size:3rem;color:#102366;text-align:center;"><b>Quantum Computing (March 11, 2026)</b></h3>
+	<h2>Speakers</h2>
+	
+	
+    <div class="speakers-container">
+        <div class="card club-card">
+            <img src="mostafizur rahman.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="https://api.drreddys.com/webinar/importance-of-api-particle-size">Dr. Mostafizur Rahaman </a>
+                </h5>
+                <p class="info-line">IBM, Bengaluru</p>
+				<p class="info-line">Domain: Quantum Computing</p>
+			
+				
+				
+            </div>
+        </div>
+		       <div class="card club-card">
+            <img src="mattews.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="https://www.aus.edu/faculty/mehmet-egilmez">Dr. Matthews Jose</a>
+                </h5>
+                <p class="info-line">INRIA, France</p>
+				<p class="info-line">Domain: Quantum Computing</p>
+			
+            </div>
+
+        </div>
+		<div class="card club-card">
+            <img src="https://www.tce.edu/sites/default/files/2023-05/mmphy.jpg" class="card-img-top" alt="Speaker Dr. Emily Chen">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="Prof.Arockiarajan-IITM.pdf">Prof. Mahendran M</a>
+                </h5>
+                <p class="info-line">Thiagarajar Coll. Engg, Madurai</p>
+				<p class="info-line">Domain: Quantum Mechanics</p>
+			
+            </div>
+
+        </div>
+		</div>
+
+</section>
+
+<section class="date-section">
+    <section class="section" id="dates">
+    <h2>Important Deadlines (dates)</h2>
+      <div class="cards-container">
+            <div class="date-card">
+                <div class="icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3>Abstract Submission</h3>
+                <p>January 20, 2026</p>
+                <div class="underline"></div>
+            </div>
+
+            <div class="date-card">
+                <div class="icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3>Intimation of Acceptance</h3>
+                <p>February 15, 2026</p>
+                <div class="underline"></div>
+            </div>
+
+            <div class="date-card">
+                <div class="icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3>Registration Deadline</h3>
+                <p>March 2, 2026</p>
+                <div class="underline"></div>
+            </div>
+
+            <div class="date-card">
+                <div class="icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3>Full-length Article <br> Submission</h3>
+                <p>March 13, 2026</p>
+                <div class="underline"></div>
+            </div>
+        </div>
+    </section>
+	
+	 </section>
+<div class="theme">
+  <div class="theme-container">
+    <section class="section" id="dates">
+    <h2>Conference Theme</h2></section>
+
+    <div class="accordion-item" id="call-for-papers">
+      <div class="accordion-header-wrapper">
+        <div class="accordion-header">Electronic Materials</div>
+        <div class="accordion-arrow">&#9660;</div>
+      </div>
+      <div class="accordion-content">
+        <ul>
+          <li>Multifunctional Materials</li>
+          <li>Flexible Electronics and Devices</li>
+          <li>Superconductors and Topological Insulators</li>
+          <li>Magnetic Materials and Spintronics</li>
+          <li>Graphene and 2D Materials</li>
+          <li>Metamaterials for Electromagnetic Cloaking</li>
+          <li>Thin Film coatings - Optical and Colour coatings</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header-wrapper">
+        <div class="accordion-header">Energy Materials</div>
+        <div class="accordion-arrow">&#9660;</div>
+      </div>
+      <div class="accordion-content">
+        <ul>
+          <li>Energy Harvesting Materials</li>
+          <li>Batteries and Supercapacitors</li>
+		    <li>Polymer Electrolytes</li>
+          <li>Nano Materials</li>
+          <li>Computational Methods and Modelling</li>
+          <li>Machine Learning for Materials Discovery</li>
+          <li>Energy materials for Hydrogen Fuel Cells</li>
+          
+        </ul>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header-wrapper">
+        <div class="accordion-header">Quantum Materials</div>
+        <div class="accordion-arrow">&#9660;</div>
+      </div>
+      <div class="accordion-content">
+        <ul>
+          <li>Quantum Computing</li>
+          <li>Neuromorphic Computing</li>
+          <li>Quantum Entanglement</li>
+          <li>Quantum Algorithm</li>
+          <li>Quantum Cryptography</li>
+          <li>Quantum Image Processing</li>
+          <li>Quantum Sensing</li>
+          <li>Quantum Communication</li>
+          <li>Quantum Computing in Healthcare</li>
+        </ul>
+      </div>
+    </div>
+	
+	<div class="accordion-item">
+      <div class="accordion-header-wrapper">
+        <div class="accordion-header">Crystal Growth and Applications</div>
+        <div class="accordion-arrow">&#9660;</div>
+      </div>
+      <div class="accordion-content">
+        <ul>
+          <li>Non Linear Optical Materials</li>
+          <li>Crystal For Biological Applications</li>
+          <li>Phase Transformation Effects in Crystal</li>
+          <li>Terahertz Generation and Spectroscopy</li>
+          
+        </ul>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header-wrapper">
+        <div class="accordion-header">Materials for Biomedical Technologies</div>
+        <div class="accordion-arrow">&#9660;</div>
+      </div>
+      <div class="accordion-content">
+        <ul>
+          <li>Polymers and Biological Systems</li>
+          <li>Smart Materials for Health Sensors and Actuators</li>
+          <li>Titanium and its Alloys</li>
+          <li>Alumina and Zirconia</li>
+          <li>Gold and Silver Nanoparticles</li>
+          <li>Magnetic Nanoparticles</li>
+          <li>Instrumentation and Experimental Techniques</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+    <section class="volunteer-section section-padding" id="committee-section">
+    <div class="container">
+      
+        <div class="text-center mb-5">
+            <h2 class="committee-heading"><b>Organizing Committee<b></h2>
+			
+            </div>
+        
+      <div class="vertical-stack">
+        <div class="vertical-member">
+          <h3 style="color: var(--primary-maroon);" class="mb-4"><b>Chief Patron</b></h3>
+          <img src="https://www.tce.edu/sites/default/files/2023-03/Trustee.jpeg" class="volunteer-image" alt="Mr. K. Hari Thiagarajan">
+          <div class="custom-block-body">
+            <h4 style="color: var(--primary-maroon);">Mr. K. Hari Thiagarajan</h4>
+            <p style="color: var(--primary-maroon); font-size:1.5rem;font-family:times new romen; font-weight:100;">Chairman &amp; Correspondent, TCE</p>
+          </div>
+        </div>
+
+        <div class="vertical-member">
+          <h3 style="color: var(--primary-maroon);" class="mb-4"><b>Patron</b></h3>
+          <img src="https://www.tce.edu/sites/default/files/2024-09/PRINCIPAL.jpg" class="volunteer-image" alt="Dr. L. Ashok Kumar">
+          <div class="custom-block-body">
+            <h4 style="color: var(--primary-maroon);">Dr. L. Ashok Kumar<span style="font-size: 0.95rem;">, Ph.D., FIETE</span></h4>
+            <p style="color: var(--primary-maroon); font-size:1.5rem;font-family:times new romen; font-weight:100;">Principal</p>
+          </div>
+        </div>
+
+        <div class="vertical-member">
+		<h3 style="color: var(--primary-maroon);" class="mb-4"><b>Conference Chair</b></h3>
+          <img src="https://www.tce.edu/sites/default/files/2023-05/mmphy.jpg" class="volunteer-image" alt="Dr. M. Mahendran">
+          <div class="custom-block-body">
+            <h4 style="color: var(--primary-maroon);">Dr. M. Mahendran<span style="font-size: 0.95rem;">, Ph.D., FASCh</span></h4>
+            <p style="color: var(--primary-maroon); font-size:1.5rem;font-family:times new romen; font-weight:100;">Professor and Head, <br>Department of Physics</p>
+			 
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mb-5">
+        <h3 style="color: var(--primary-maroon);"><b>Organizing Secretaries</b></h3>
+      </div>
+      <div class="role-row">
+        <div class="role-member">
+          <img src="https://www.tce.edu/sites/default/files/2023-05/mtphy.jpg" class="volunteer-image" alt="Dr. M. Tamil Elakkiya">
+          <div class="custom-block-body">
+            <h4 style="color: var(--primary-maroon);">Dr. M. Tamilelakkiya</h4>
+            <p style="color: var(--primary-maroon); font-size:1.5rem;font-family:times new romen; font-weight:100;">Assistant Professor<br>Department of Physics</p>
+			
+          </div>
+        </div>
+
+        <div class="role-member">
+          <img src="https://www.tce.edu/staff_profile/faculty/image/faculty-photo/skphy.jpg" class="volunteer-image" alt="Dr. S. Karthickprabhu">
+          <div class="custom-block-body">
+            <h4 style="color: var(--primary-maroon);">Dr. S. Karthickprabhu</h4>
+            <p style="color: var(--primary-maroon); font-size:1.5rem;font-family:times new romen; font-weight:100;">Assistant Professor<br>Department of Physics</p>
+			
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mb-5">
+        <h3 style="color: var(--primary-maroon);"><b>Coordinators</b></h3>
+      </div>
+      <div class="role-row">
+        <div class="role-member">
+		 <img src="https://www.tce.edu/sites/default/files/2024-03/vaphy.jpg" class="volunteer-image" alt="Dr. V. Aravindan">
+          <div class="custom-block-body">
+            <h4 style="color: var(--primary-maroon);">Dr. V. Aravindan</h4>
+            <p style="color: var(--primary-maroon); font-size:1.5rem;font-family:times new romen; font-weight:100;">Assistant Professor<br>Department of Physics</p>
+			
+            
+          </div>
+        </div>
+        <div class="role-member">
+           <img src="https://www.tce.edu/sites/default/files/2024-07/pskphy.jpg" class="volunteer-image" alt="Dr. P. Sivakumar">
+          <div class="custom-block-body">
+            <h4 style="color: var(--primary-maroon);">Dr. P. Sivakumar</h4>
+            <p style="color: var(--primary-maroon); font-size:1.5rem;font-family:times new romen; font-weight:100;">Assistant Professor<br>Department of Physics</p>
+			
+          </div>
+        </div>
+        <div class="role-member">
+          <img src="Karuppasamy.jpg" class="volunteer-image" alt="Dr. B. Karuppasamy">
+          <div class="custom-block-body">
+            <h4 style="color: var(--primary-maroon);">Dr. B. Karuppasamy</h4>
+            <p style="color: var(--primary-maroon); font-size:1.5rem;font-family:times new romen; font-weight:100;">Assistant Professor<br>Department of Physics</p> 
+
+			</div>
+        </div>
+        <div class="role-member">
+          <img src="Vijayanarayanan.jpg" class="volunteer-image" alt="Dr. V. Vijayanarayanan">
+          <div class="custom-block-body">
+            <h4 style="color: var(--primary-maroon);">Dr. V. Vijayanarayanan</h4>
+            <p style="color: var(--primary-maroon); font-size:1.5rem;font-family:times new romen; font-weight:100;">Assistant Professor<br>Department of Physics</p> 
+			
+			</div>
+
+        </div>
+      </div>
+
+    </div>
+	
+	
+  </section>
+  <div class="a-container">
+
+  <!-- International Advisory Committee -->
+  <section class="a-committee">
+    <h2>International Advisory Committee</h2>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Organization/Institution</th>
+        <th>Country</th>
+      </tr>
+      <tr><td>Dr. Ananthavel S</td><td>AN2 Therapeutics</td><td>USA</td></tr>
+
+      <tr><td>Prof. Arindam Ghosh</td><td>Indian Institute of Science</td><td>India</td></tr>
+<tr><td>Prof. Arockiarajan A</td><td>Indian Institute of Tech Madras</td><td>India</td></tr>
+      <tr><td>Prof. Ash Parameshwaran</td><td>Simon Fraser University</td><td>Canada</td></tr>
+      <tr><td>Prof. Baskaran G</td><td>IMSC / IITM</td><td>India</td></tr>
+      <tr><td>Prof. Franca Albertini</td><td>IMEM - CNR</td><td>Italy</td></tr>
+      <tr><td>Prof. Gopalakrishnan S</td><td>Indian Institute of Science</td><td>India</td></tr>
+      <tr><td>Prof. Hideki Hosoda</td><td>Tokyo Institute of Technology</td><td>Japan</td></tr>
+      <tr><td>Prof. Jena Puru</td><td>Virginia Commonwealth University</td><td>USA</td></tr>
+      <tr><td>Prof. Kawazoe Yoshiyuki</td><td>Tohoku University</td><td>Japan</td></tr>
+      <tr><td>Prof. Koushik Biswas</td><td>Indian Institute of Technology Kharagpur</td><td>India</td></tr>
+      <tr><td>Prof. Marcel Dapino*</td><td>Ohio State University </td><td>USA</td></tr>
+      <tr><td>Dr. Prabhakar Marur</td><td>Ixor Systems Pvt Ltd</td><td>India</td></tr>
+      <tr><td>Prof. Ramesh Chandra Mallik</td><td>Indian Institute of Science</td><td>India</td></tr>
+      <tr><td>Prof. Ratchatee </td><td>Kasetsart University</td><td>Thailand</td></tr>
+      <tr><td>Prof. Ratnamala Chatterjee</td><td>Indian Institute of Technology Delhi</td><td>India</td></tr>
+      <tr><td>Prof. Sakthivel Sadaiyappan</td><td>University of Arizona</td><td>USA</td></tr>
+      <tr><td>Prof. Tanusri Saha Dasgupta</td><td>S. N. Bose National Centre for Basic Sciences</td><td>India</td></tr>
+      <tr><td>Prof. Thallada Bhaskar</td><td>CSIR - AMPRI</td><td>India</td></tr>
+      <tr><td>Prof. Thayumanavan S</td><td>University of Massachusetts Amherst</td><td>USA</td></tr>
+      <tr><td>Prof. Valavan S E</td><td>Republic Polytechnic University</td><td>Singapore</td></tr>
+      <tr><td>Prof. Varadan Vijay</td><td>Pennsylvania State University</td><td>USA</td></tr>
+      <tr><td>Prof. Yusuf S M</td><td>BARC / UM-DAE (CEBS)</td><td>India</td></tr>
+<tr><td></td>
+<td style:"text-align:left">*to be confirmed</td></tr>
+
+
+    </table>
+  </section>
+
+  <!-- National Advisory Committee -->
+  <section class="a-committee">
+    <h2>National Advisory Committee</h2>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Organization/Institution</th>
+        <th>City</th>
+      </tr>
+      <tr><td>Prof. Anitha K</td><td>Madurai Kamaraj University</td><td>Madurai</td></tr>
+      
+      <tr><td>Prof. Arumugum S</td><td>Tamilnadu Open University</td><td>Chennai</td></tr>
+      <tr><td>Prof. Ashok Kumar Pandey</td><td>Indian Institute of Technology Hyderabad</td><td>Hyderabad</td></tr>
+      <tr><td>Prof. Gopalakrishnan N</td><td>National Institute of Technology</td><td>Tiruchirappalli</td></tr>
+      <tr><td>Prof. Gururajan M P</td><td>Indian Institute of Technology Bombay</td><td>Mumbai</td></tr>
+<tr><td>Prof. Jayavel R</td><td>Anna University</td><td>Chennai</td></tr>
+      <tr><td>Prof. Jeyanthinath M</td><td>Madurai Kamaraj University</td><td>Madurai</td></tr>
+
+<tr><td>Prof. Kalpana G</td><td>Anna University</td><td>Chennai</td></tr>
+      <tr><td>Prof. Krishnamoorthy K</td><td>CSIR – National Chemical Laboratory</td><td>Pune</td></tr>
+<tr><td>Prof. Muthu Senthil Pandian </td><td>SSN College of Engineering</td><td>Chennai</td></tr>
+      <tr><td>Dr. Nimai C. Pramanik</td><td>CSIR – CGCRI</td><td>Kolkata</td></tr>
+      <tr><td>Prof. Paul Joseph D</td><td>National Institute of Technology</td><td>Warangal</td></tr>
+      <tr><td>Prof. Ponpandian N</td><td>Bharathiar University</td><td>Coimbatore</td></tr>
+      <tr><td>Prof. Priya Mahadevan</td><td>S. N. Bose National Centre for Basic Sciences</td><td>Kolkata</td></tr>
+      <tr><td>Prof. Ravi G*</td><td>Alagappa University</td><td>Karaikudi</td></tr>
+      <tr><td>Prof. Sankar Natesan</td><td>Madurai Kamaraj University</td><td>Madurai</td></tr>
+      <tr><td>Dr. Santhanam R</td><td>DRDO, DRDL</td><td>Hyderabad</td></tr>
+      <tr><td>Prof. Senthil Selvan J</td><td>Pondicherry University</td><td>Puducherry</td></tr>
+      <tr><td>Dr. Shinde R R</td><td>RRCAT</td><td>Indore</td></tr>
+      <tr><td>Prof. Sivakumar S M*</td><td>Indian Institute of Technology Madras</td><td>Chennai</td></tr>
+      <tr><td>Prof. Sri Sivakumar</td><td>Indian Institute of Technology Kanpur</td><td>Kanpur</td></tr>
+      <tr><td>Prof. Subramanian V</td><td>Indian Institute of Technology Madras</td><td>Chennai</td></tr>
+      <tr><td>Prof. Venkateshwaran C</td><td>University of Madras</td><td>Chennai</td></tr>
+      <tr><td>Dr. Vijayan N</td><td>CSIR – National Physical Laboratory</td><td>New Delhi</td></tr>
+    
+    </table>
+  </section>
+
+</div>
+</Section>
+  
+
+</div>
+
+<div class="g-container" id="register">
+    <!-- Section 1: Author Guidelines -->
+    <div class="section-box">
+      <h1 style="text-align: center; color:#800000;"><b>Author Guidelines</b></h1>
+      <ul class="guidelines">
+        <li>MQUBIT 2026 invites original full-length research papers from research scholars, academicians, R&D experts and industry professionals across the world.</li>
+        <li>Full-length original research or review articles not exceeding 6 pages shall be submitted.</li>
+        <li>The manuscript must present original work (ideas, analysis, results, etc.) and should not be published or under review elsewhere.</li>
+        <li>Authors are required to provide a plagiarism report using Turnitin within 20% of plagiarism level.</li>
+        <li>The manuscript must include the names, affiliations, and e-mail IDs of all authors, and be submitted as a soft copy through the submission portal.</li>
+        <li>All manuscripts will undergo peer review. If revisions are suggested, the updated version must be submitted within ten days of notification.</li>
+      </ul>
+    </div>
+
+    <!-- Section 2: Paper Submission -->
+    <div class="section-box">
+      <h1 style="text-align: center; color:#800000;"><b>Paper Submission</b></h1>
+      <ul class="guidelines">
+        <li>The <a href="https://cmt3.research.microsoft.com/" target="_blank">Microsoft CMT service</a> is used for managing the peer-review process. This service is provided free of charge by Microsoft, including Azure and software support.</li>
+        <li>Read through the Author Guidelines carefully and proceed with submission.</li>
+        <li>Paper should not exceed more than 6 pages.</li>
+        <li>Prepare the paper in the prescribed format. <a href="#">Click here</a> to download the format.</li>
+      </ul>
+    </div>
+  </div>
+
+
+
+<div class="registration-wrapper">
+    <h2 class="registration-title">Registration Details</h2>
+    <table class="registration-table">
+      <thead>
+        <tr>
+          <th rowspan="2">Category</th>
+          <th rowspan="2">Pre Conference<br>Workshop only</th>
+          <th rowspan="2">Conference<br>only</th>
+          <th rowspan="2">Pre Conference<br>Workshop + Conference</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Students / Ph.D Scholars</td>
+          <td>₹ 1180.00 </td>
+          <td>₹ 1770.00</td>
+          <td>₹ 2360.00</td>
+        </tr>
+        <tr>
+          <td>Delegates / Faculty</td>
+          <td>₹ 1180.00 </td>
+          <td>₹ 3540.00 </td>
+          <td>₹ 4130.00 </td>
+        </tr>
+        <tr>
+          <td>Industry Participants</td>
+          <td>₹ 3540.00</td>
+          <td>₹ 5900.00 </td>
+          <td>₹ 8850.00 </td>
+        </tr>
+        <tr>
+          <td>Overseas Participants</td>
+          <td>$ 150.00</td>
+          <td>$ 200.00</td>
+          <td>$ 300.00</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="registration-note">* Fees inclusive of 18 % GST in INR or The mentioned fees is inclusive of 18 % GST in INR</p>
+  </div>
+
+    <footer class="footerbody" id="footer section">
+        <div class="footer-container">
+            <div class="footer-section footer-branding">
+                <img src="D:\conference project\tcelogo.png" alt="College Logo" class="college-logo">
+                <img src="D:\conference project\c -logo.jpg" alt="Conference Logo" class="conference-logo">
+                <p>© 2025 TCE Conference.<br> All rights reserved.</p>
+            </div>
+
+            <div class="footer-section footer-navigation">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About the Conference</a></li>
+                    <li><a href="#program">Program</a></li>
+                    <li><a href="#speakers">Speakers</a></li>
+                    <li><a href="#registration">Registration</a></li>
+                    <li><a href="#venue">Venue & Travel</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section footer-contact">
+                <h3>Contact Us</h3>
+                <p>Email: <a href="mailto:info@collegeconference.com">info@collegeconference.com</a></p>
+                <p>Karthik Brabu,   &#128222 +91 78451 37380</p>
+				<p>Aravind,         &#128222 +91 82202 53407</p>
+				<p>Karuppuswamy,    &#128222 +91 95668 86204</p>
+				<p>Sivakumar,       &#128222 +91 97892 49754</p>
+				<p>Vijayanarayanan, &#128222 +91 81481 07008</p>
+				
+				
+				
+				
+				
+                <p>Department of Physics</p>
+                <p>Thiagarajar College of engineering</p>
+                <p>Madurai, Tamil Nadu, India</p>
+            </div>
+
+            <div class="footer-section footer-social">
+                <h3>Connect With Us</h3>
+                <div class="social-icons">
+                    <a href="https://twitter.com/yourconference" target="_blank" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18.244 2.25h3.308l-7.227 8.261L22 21.75h-7.113L10.952 13.06L4.117 21.75H.807l7.228-8.261L2 2.25h7.113L13.048 10.94L18.244 2.25zm-2.91 17.297h1.74l-5.264-6.002L6.386 4.25H4.51L10.742 11.23L15.334 19.547z" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="https://facebook.com/yourconference" target="_blank" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5V5c0-2.761-2.239-5-5-5zm-3 7h-2v2h2v3h-2v7h-3v-7H8V9h2V7h3c1.33 0 2-0.89 2-2V4h-3V3h3v4z" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/yourconference" target="_blank" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20.447 20.452h-3.554v-5.564c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.662H9.109V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.064-2.065 2.062 2.062 0 012.064-2.066c1.132 0 2.064.933 2.064 2.066 0 1.13-.933 2.065-2.064 2.065zm-.011 13.012H8.89V9H5.337v11.445zM12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0z" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com/yourconference" target="_blank" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.071 1.17.062 1.748.261 2.129.406.407.154.743.344 1.014.614.271.27.46.607.614 1.014.145.38.344.958.406 2.129.06 1.265.071 1.646.071 4.85s-.012 3.584-.071 4.85c-.062 1.17-.261 1.748-.406 2.129-.154.407-.344.743-.614 1.014-.27.271-.607.46-.1014.614-.38.145-.958.344-2.129.406-1.265.06-1.646.071-4.85.071s-3.584-.012-4.85-.071c-1.17-.062-1.748-.261-2.129-.406-.407-.154-.743-.344-1.014-.614-.271-.27-.46-.607-.614-1.014-.145-.38-.344-.958-.406-2.129-.06-1.265-.071-1.646-.071-4.85s.012-3.584.071-4.85c.062-1.17.261-1.748.406-2.129.154-.407.344-.743.614-1.014.27-.271.607-.46.1014-.614.38-.145.958-.344 2.129-.406 1.265-.06 1.646-.071 4.85-.071zm0-2.163c-3.259 0-3.667.014-4.947.072-1.378.072-2.361.344-3.218.683-.848.337-1.57.77-2.285 1.484-.715.715-1.147 1.437-1.484 2.285-.339.857-.611 1.839-.683 3.218-.058 1.28-.072 1.688-.072 4.947s.014 3.667.072 4.947c.072 1.378.344 2.361.683 3.218.337.848.77 1.57 1.484 2.285.715.715 1.437 1.147 2.285 1.484.857.339 1.839.611 3.218.683 1.28.058 1.688.072 4.947.072s3.667-.014 4.947-.072c1.378-.072 2.361-.344 3.218-.683.848-.337 1.57-.77 2.285-1.484.715-.715 1.437-1.147 1.484-2.285.339-.857.611-1.839.683-3.218.058-1.28.072-1.688.072-4.947s-.014-3.667-.072-4.947c-.072-1.378-.344-2.361-.683-3.218-.337-.848-.77-1.57-1.484-2.285-.715-.715-1.437-1.147-2.285-1.484-.857-.339-1.839-.611-3.218-.683-1.28-.058-1.688-.072-4.947-.072zm0 5.86c-3.282 0-5.939 2.657-5.939 5.939s2.657 5.939 5.939 5.939 5.939-2.657 5.939-5.939-2.657-5.939-5.939-5.939zm0 9.77a3.831 3.831 0 01-3.831-3.831c0-2.115 1.716-3.831 3.831-3.831s3.831 1.716 3.831 3.831c0 2.115-1.716 3.831-3.831 3.831zm6.406-11.841c-.675 0-1.223.549-1.223 1.223s.549 1.223 1.223 1.223 1.223-.549 1.223-1.223-.549-1.223-1.223-1.223z" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="https://youtube.com/yourconference" target="_blank" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21.84 7.21c-.19-.68-.76-1.25-1.44-1.44C18.9 5.25 12 5.25 12 5.25S5.1 5.25 3.6 5.77c-.68.19-1.25.76-1.44 1.44C1.65 8.68 1.5 12 1.5 12s.15 3.32.41 4.79c.19.68.76 1.25 1.44 1.44C5.1 18.75 12 18.75 12 18.75s6.9 0 8.4-.52c.68-.19 1.25-.76 1.44-1.44.26-1.47.41-4.79.41-4.79s-.15-3.32-.41-4.79zM9.54 16.5V7.5L16.5 12l-6.96 4.5z" fill="currentColor"/>
+                        </svg>
+                    </a>
+                </div>
+                <p><a href="#privacy-policy">Privacy Policy</a> | <a href="#terms-conditions">Terms & Conditions</a></p>
+                <p><b><br>Designed and Developed by TCE IT Students:</b><br><br>
+				 Shamily Rethesia J<br>
+				 Pradeepa S<br>
+				 Sandhiya M.V<br>
+				 Abinaya P.K<br>
+				 Samyukta<br>
+				 
+				</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="lightbox-overlay">
+        <img id="lightbox-content" src="" alt="Zoomed image">
+    </div>
+	
+	
+	
+	
+	
+	
+	
+ <script>
+    const slides = document.querySelectorAll(".slide");
+    let currentSlide = 0;
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.remove("active");
+        if (i === index) slide.classList.add("active");
+      });
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    setInterval(nextSlide, 10000);
+  </script>
+  
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Navbar collapse on link click (for mobile)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function () {
+                const navbarToggler = document.querySelector('.navbar-toggler');
+                const navbarCollapse = document.querySelector('#navbarNav');
+                if (navbarToggler && navbarCollapse && navbarCollapse.classList.contains('show')) {
+                    navbarToggler.click();
+                }
+                // No need to prevent default; browser handles jump
+            });
+        });
+
+        // Lightbox functionality (optional, if used)
+        const images = document.querySelectorAll('.about-image img, .speakers-container img, .incharge-card img');
+        const lightboxOverlay = document.getElementById('lightbox-overlay');
+        const lightboxContent = document.getElementById('lightbox-content');
+
+        if (lightboxOverlay && lightboxContent) {
+            images.forEach(image => {
+                image.addEventListener('click', () => {
+                    lightboxContent.src = image.src;
+                    lightboxOverlay.style.display = 'flex';
+                });
+            });
+
+            lightboxOverlay.addEventListener('click', () => {
+                lightboxOverlay.style.display = 'none';
+            });
+        } else {
+            console.warn("Lightbox elements not found.");
+        }
+    });
+</script>
+
+</body>
+</html>
